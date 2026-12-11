@@ -1,17 +1,16 @@
 User-agent: *
 Allow: /
-Allow: /guides
-Allow: /receipt-scanner
-Allow: /about
-Allow: /privacy
-Allow: /cookies
-
 Disallow: /dashboard
 Disallow: /transactions
 Disallow: /analytics
 Disallow: /profile
-Disallow: /login
-Disallow: /signup
-Disallow: /register
+Disallow: /api/
+Disallow: /auth/
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
 
 Sitemap: https://iexpenses.xyz/sitemap.xml

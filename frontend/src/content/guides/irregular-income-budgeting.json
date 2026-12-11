@@ -1,0 +1,82 @@
+{
+  "slug": "irregular-income-budgeting",
+  "title": "Budgeting on Irregular or Freelance Income",
+  "seoTitle": "How to Budget with Irregular Freelance Income | iExpenses",
+  "description": "A practical system for variable income: find your baseline, fund fixed costs first, smooth the peaks, set aside tax money, and size a buffer that fits reality.",
+  "category": "Budgeting methods",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 9,
+  "intro": "A monthly budget assumes the same amount arrives each month. Freelance work, commissions, seasonal jobs, and shift work do not cooperate. The solution is not a more precise prediction. It is a system that works across a range of months.",
+  "sections": [
+    {
+      "heading": "Find the baseline month, not the average month",
+      "paragraphs": [
+        "An average can be pulled upward by one unusually good month and hide the pressure of a normal one. List the last six to twelve months of income and identify the amount you could rely on most months. A conservative baseline is usually below the average and above the worst month. It is the number you use for fixed costs.",
+        "Treat income above the baseline as surplus with a job, not as a reason to raise your standard costs. If the surplus arrives regularly, you can revise the baseline slowly. Raising fixed commitments on the strength of a single good month is how variable-income budgets get into trouble."
+      ]
+    },
+    {
+      "heading": "Separate the money into buckets as it arrives",
+      "paragraphs": [
+        "When a payment lands, divide it before it blends into everyday spending. A simple split is: tax set-aside, fixed costs, living costs, buffer, and goals. The percentages depend on your situation, but the order should be deliberate. The tax bucket is not optional if you are responsible for your own tax payments.",
+        "Use separate accounts or clearly labeled envelopes if that helps you avoid accidental spending. The goal is to make the purpose of each portion visible. A single account with a mental note is fragile in a month with several payments arriving at different times."
+      ],
+      "list": [
+        "Tax set-aside based on your local rules",
+        "Fixed costs for the current and next month",
+        "Living costs at the baseline level",
+        "Buffer for slow months",
+        "Goals and optional spending"
+      ]
+    },
+    {
+      "heading": "Smooth the peaks with a buffer",
+      "paragraphs": [
+        "A buffer is what turns irregular income into a manageable rhythm. Size it to cover the gap between your baseline and your fixed costs for one to three months, depending on how volatile the work is. Build it from surplus months before increasing discretionary spending.",
+        "The buffer is not a goal to maximize forever. It is a working reserve that lets you pay fixed costs when a payment is late or a month is quiet. Track it separately from savings for long-term goals so you do not accidentally spend the reserve on an optional purchase."
+      ]
+    },
+    {
+      "heading": "Pay yourself a steady amount when possible",
+      "paragraphs": [
+        "Once the buffer is funded, consider paying yourself a fixed amount from the business or irregular income into the account you use for living costs. The surplus stays in the buffer or moves to goals. This creates a predictable personal budget even when the underlying income varies.",
+        "The steady amount should be based on the baseline, not the best month. Review it quarterly. If the buffer is consistently growing, you can raise the amount or move more to goals. If it is shrinking, lower the amount before the reserve runs out. The adjustment should be deliberate, not reactive."
+      ]
+    },
+    {
+      "heading": "Handle tax and large irregular costs",
+      "paragraphs": [
+        "Set aside tax money when income arrives, using the rate that applies to your situation. Confirm the rules locally and adjust when income changes. Keep the tax money separate and do not count it as available cash. A large tax bill is easier to pay when the money was assigned months earlier.",
+        "Annual costs such as insurance, equipment replacement, and professional fees should have a sinking fund. Divide the expected annual amount by the number of income events or months and assign that slice each time. When the bill arrives, it does not have to compete with living costs."
+      ]
+    },
+    {
+      "heading": "Review monthly and plan for the quiet season",
+      "paragraphs": [
+        "Review income, fixed costs, buffer movement, and tax set-aside every month. Look for patterns by season or client type. If you know a quiet period is coming, reduce optional spending and protect the buffer before it arrives. Planning for the quiet season is more effective than reacting to it.",
+        "Irregular income is not a failure of discipline. It is a different rhythm that needs a different structure. The aim is a system that stays calm in a slow month and does not inflate in a strong one. A record of what actually happened is the foundation for that system."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Budget from a conservative baseline, not an average pulled up by one good month.",
+    "Split each payment into tax, fixed costs, living costs, buffer, and goals.",
+    "Use a buffer to smooth peaks and cover slow months.",
+    "Review quarterly and prepare for known quiet seasons."
+  ],
+  "faq": [
+    {
+      "q": "How large should my buffer be?",
+      "a": "Aim for one to three months of fixed costs, depending on how volatile your income is. Build it from surplus before increasing discretionary spending."
+    },
+    {
+      "q": "Should I pay myself a fixed salary?",
+      "a": "It can help once the buffer is funded. Base the amount on your baseline income and review it quarterly."
+    },
+    {
+      "q": "How do I set aside tax with irregular income?",
+      "a": "Assign a percentage of each payment when it arrives and keep it separate. Confirm the rate and deadlines that apply where you live."
+    }
+  ]
+}

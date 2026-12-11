@@ -53,10 +53,24 @@ export default function About() {
             The tracker is not a bank, investment platform, credit service, tax service, or source of individualized financial advice. It does not promise that tracking alone will improve a person’s finances. The project is intended to make recording and reviewing purchases more straightforward, so users can bring their own context and judgment to the information.
           </p>
           <p>
-            iExpenses is developed by Barusology INITIATIVE. For details about account information, analytics, advertising technologies, and data handling, review our <a className="underline underline-offset-4" href="/privacy">privacy policy</a> and <a className="underline underline-offset-4" href="/cookies">cookie policy</a>.
+            iExpenses is developed by Barusology INITIATIVE. The public product tour shows the
+            dashboard, receipt scanning flow, and analytics using sample records, so the workflow
+            can be reviewed without creating an account. The guide library covers expense
+            categories, budgeting methods, receipts, cash tracking, subscriptions, and monthly
+            reviews.
+          </p>
+          <p>
+            For details about account information, analytics, advertising technologies, and data
+            handling, review our <a className="underline underline-offset-4" href="/privacy">privacy policy</a>,{" "}
+            <a className="underline underline-offset-4" href="/cookies">cookie policy</a>, and{" "}
+            <a className="underline underline-offset-4" href="/terms">terms of use</a>. Support and
+            privacy requests are handled through the <a className="underline underline-offset-4" href="/contact">contact page</a>.
           </p>
           <a href="/guides" className="inline-flex items-center gap-2 font-semibold" style={{ color: "var(--brand)" }}>
             Browse the practical guides <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </a>
+          <a href="/demo" className="ml-5 inline-flex items-center gap-2 font-semibold" style={{ color: "var(--brand)" }}>
+            Take the product tour <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </section>
       </article>

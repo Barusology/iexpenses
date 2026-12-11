@@ -25,7 +25,10 @@ export default function PublicSiteLayout({ children }) {
             <a className="hidden text-ink-2 hover:text-ink-1 sm:inline" href="/guides">
               Guides
             </a>
-            <a className="hidden text-ink-2 hover:text-ink-1 md:inline" href="/receipt-scanner">
+            <a className="hidden text-ink-2 hover:text-ink-1 md:inline" href="/demo">
+              Product tour
+            </a>
+            <a className="hidden text-ink-2 hover:text-ink-1 lg:inline" href="/receipt-scanner">
               Receipt scanner
             </a>
             <a className="hidden text-ink-2 hover:text-ink-1 lg:inline" href="/about">
@@ -37,9 +40,12 @@ export default function PublicSiteLayout({ children }) {
               </summary>
               <div className="absolute right-0 top-full z-30 mt-2 grid min-w-48 gap-1 rounded-xl border border-hairline bg-surface-1 p-2 shadow-lg">
                 <a className="rounded-lg px-3 py-2 text-ink-2 hover:bg-tint-hover hover:text-ink-1" href="/guides">Guides</a>
+                <a className="rounded-lg px-3 py-2 text-ink-2 hover:bg-tint-hover hover:text-ink-1" href="/demo">Product tour</a>
                 <a className="rounded-lg px-3 py-2 text-ink-2 hover:bg-tint-hover hover:text-ink-1" href="/receipt-scanner">Receipt scanner</a>
                 <a className="rounded-lg px-3 py-2 text-ink-2 hover:bg-tint-hover hover:text-ink-1" href="/about">About</a>
+                <a className="rounded-lg px-3 py-2 text-ink-2 hover:bg-tint-hover hover:text-ink-1" href="/contact">Contact</a>
                 <a className="rounded-lg px-3 py-2 text-ink-2 hover:bg-tint-hover hover:text-ink-1" href="/privacy">Privacy</a>
+                <a className="rounded-lg px-3 py-2 text-ink-2 hover:bg-tint-hover hover:text-ink-1" href="/terms">Terms</a>
               </div>
             </details>
             <a
@@ -57,22 +63,27 @@ export default function PublicSiteLayout({ children }) {
       </main>
 
       <footer className="mt-20 border-t border-hairline">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-8 text-sm text-ink-3 sm:flex-row sm:items-center sm:justify-between">
-          <div className="space-y-1">
-            <p>Powered by Barusology INITIATIVE</p>
-            <p>© 2026 iEXPENSES. All rights reserved.</p>
+        <div className="mx-auto max-w-6xl px-5 py-9">
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
+            <div className="space-y-1 text-sm text-ink-3">
+              <p>Powered by Barusology INITIATIVE</p>
+              <p>© 2026 iEXPENSES. All rights reserved.</p>
+              <p className="max-w-xs pt-2 text-xs leading-5">
+                A personal recordkeeping tool, not a bank, tax service, or financial adviser.
+              </p>
+            </div>
+            <nav aria-label="Footer navigation" className="grid gap-x-8 gap-y-2 text-sm text-ink-3 sm:grid-cols-2">
+              <a className="hover:text-ink-1" href="/guides">All guides</a>
+              <a className="hover:text-ink-1" href="/demo">Product tour</a>
+              <a className="hover:text-ink-1" href="/receipt-scanner">Receipt scanner</a>
+              <a className="hover:text-ink-1" href="/expense-tracking-guide">Expense tracking guide</a>
+              <a className="hover:text-ink-1" href="/about">About</a>
+              <a className="hover:text-ink-1" href="/contact">Contact</a>
+              <a className="hover:text-ink-1" href="/privacy">Privacy policy</a>
+              <a className="hover:text-ink-1" href="/terms">Terms of use</a>
+              <a className="hover:text-ink-1" href="/cookies">Cookie policy</a>
+            </nav>
           </div>
-          <nav aria-label="Footer navigation" className="flex flex-wrap items-center gap-x-5 gap-y-2">
-            <a className="hover:text-ink-1" href="/guides">All guides</a>
-            <a className="hover:text-ink-1" href="/guides/track-expenses-without-bank-linking">Track without bank linking</a>
-            <a className="hover:text-ink-1" href="/guides/receipt-organization-tips">Organize receipts</a>
-            <a className="hover:text-ink-1" href="/guides/monthly-spending-check-in">Monthly check-in</a>
-            <a className="hover:text-ink-1" href="/receipt-scanner">Receipt scanner</a>
-            <a className="hover:text-ink-1" href="/about">About</a>
-            <a className="hover:text-ink-1" href="/expense-tracking-guide">Expense tracking guide</a>
-            <a className="hover:text-ink-1" href="/privacy">Privacy policy</a>
-            <a className="hover:text-ink-1" href="/cookies">Cookie policy</a>
-          </nav>
         </div>
       </footer>
     </div>

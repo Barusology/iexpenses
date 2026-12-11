@@ -214,6 +214,17 @@ export default function Layout({ children }) {
         <div className="px-4 lg:px-8 py-6 lg:py-8 relative">
           {children}
         </div>
+
+        <footer className="border-t border-hairline px-4 lg:px-8 py-5">
+          <nav aria-label="Footer navigation" className="flex flex-wrap gap-x-5 gap-y-2 text-xs text-ink-3">
+            <a className="hover:text-ink-1" href="/">Public site</a>
+            <a className="hover:text-ink-1" href="/guides">Guides</a>
+            <a className="hover:text-ink-1" href="/about">About</a>
+            <a className="hover:text-ink-1" href="/contact">Contact</a>
+            <a className="hover:text-ink-1" href="/privacy">Privacy</a>
+            <a className="hover:text-ink-1" href="/terms">Terms</a>
+          </nav>
+        </footer>
       </main>
 
       <ExpenseModal open={addOpen} onOpenChange={setAddOpen} />

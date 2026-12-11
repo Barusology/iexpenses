@@ -1,0 +1,155 @@
+{
+  "origin": "https://iexpenses.xyz",
+  "pages": [
+    {
+      "path": "/",
+      "title": "iExpenses | Personal Expense Tracker & AI Receipt Scanner",
+      "description": "Track daily personal expenses, scan receipts with AI OCR, and analyze monthly spending categories without linking your bank account.",
+      "index": true,
+      "ads": false,
+      "sitemap": true,
+      "priority": 1.0,
+      "changefreq": "weekly"
+    },
+    {
+      "path": "/demo",
+      "title": "iExpenses Product Tour: Dashboard, Receipt Scanner and Analytics",
+      "description": "Take a guided tour of the iExpenses expense tracker before signing up: dashboard, AI receipt scanning, and category analytics.",
+      "index": true,
+      "ads": false,
+      "sitemap": true,
+      "priority": 0.9,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/guides",
+      "title": "Personal Finance and Expense Tracking Guides | iExpenses",
+      "description": "Original, practical guides on expense categories, budgeting methods, receipts, cash tracking, subscriptions, and monthly spending reviews.",
+      "index": true,
+      "ads": true,
+      "sitemap": true,
+      "priority": 0.9,
+      "changefreq": "weekly"
+    },
+    {
+      "path": "/receipt-scanner",
+      "title": "AI Receipt Scanner for Personal Expenses | iExpenses",
+      "description": "Learn how receipt OCR can extract purchase details, what to verify before saving, and how iExpenses handles the scanning workflow.",
+      "index": true,
+      "ads": true,
+      "sitemap": true,
+      "priority": 0.9,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/expense-tracking-guide",
+      "title": "How to Track Monthly Expenses: A Practical Guide | iExpenses",
+      "description": "A step-by-step guide to building an expense-tracking routine, choosing categories, reviewing spending, and keeping useful records.",
+      "index": true,
+      "ads": true,
+      "sitemap": true,
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/guides/track-expenses-without-bank-linking",
+      "title": "How to Track Expenses Without Linking Your Bank | iExpenses",
+      "description": "A practical method for recording personal expenses manually, protecting account access, and building a useful spending history.",
+      "index": true,
+      "ads": true,
+      "sitemap": true,
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/guides/receipt-organization-tips",
+      "title": "How to Organize Receipts for Monthly Budgeting | iExpenses",
+      "description": "Learn how to capture, verify, categorize, and review paper and digital receipts as part of a consistent monthly spending routine.",
+      "index": true,
+      "ads": true,
+      "sitemap": true,
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/guides/monthly-spending-check-in",
+      "title": "A 15-Minute Monthly Spending Check-In | iExpenses",
+      "description": "Use a concise monthly review to check records, understand category changes, and choose a realistic next step.",
+      "index": true,
+      "ads": true,
+      "sitemap": true,
+      "priority": 0.8,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/about",
+      "title": "About iExpenses | Personal Expense Tracking",
+      "description": "Learn about iExpenses, a personal expense tracker for recording purchases, organizing spending, and reviewing your own records.",
+      "index": true,
+      "ads": false,
+      "sitemap": true,
+      "priority": 0.6,
+      "changefreq": "monthly"
+    },
+    {
+      "path": "/contact",
+      "title": "Contact iExpenses | Support and Privacy Requests",
+      "description": "How to reach the iExpenses team for support, privacy requests, corrections, or feedback about the expense tracker.",
+      "index": true,
+      "ads": false,
+      "sitemap": true,
+      "priority": 0.5,
+      "changefreq": "yearly"
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy | iExpenses",
+      "description": "Read how iExpenses handles account information, expense records, analytics, and Google advertising technologies.",
+      "index": true,
+      "ads": false,
+      "sitemap": true,
+      "priority": 0.5,
+      "changefreq": "yearly"
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of Use | iExpenses",
+      "description": "The terms that apply when you use the iExpenses expense tracker, including acceptable use, accounts, and limitations.",
+      "index": true,
+      "ads": false,
+      "sitemap": true,
+      "priority": 0.5,
+      "changefreq": "yearly"
+    },
+    {
+      "path": "/cookies",
+      "title": "Cookie Policy | iExpenses",
+      "description": "Which essential and optional cookies iExpenses uses, which pages load Google AdSense, and how to change your choices.",
+      "index": true,
+      "ads": false,
+      "sitemap": true,
+      "priority": 0.4,
+      "changefreq": "yearly"
+    },
+    {
+      "path": "/login",
+      "title": "Sign In to iExpenses | Personal Expense Tracker",
+      "description": "Sign in to iExpenses to record purchases, scan receipts, and review your monthly spending records.",
+      "index": true,
+      "ads": false,
+      "sitemap": true,
+      "priority": 0.3,
+      "changefreq": "yearly"
+    },
+    {
+      "path": "/signup",
+      "title": "Create a Free iExpenses Account | Personal Expense Tracker",
+      "description": "Create a free iExpenses account to track expenses, scan receipts with AI OCR, and review category spending trends.",
+      "index": true,
+      "ads": false,
+      "sitemap": true,
+      "priority": 0.3,
+      "changefreq": "yearly"
+    }
+  ]
+}

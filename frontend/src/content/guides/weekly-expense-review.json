@@ -1,0 +1,81 @@
+{
+  "slug": "weekly-expense-review",
+  "title": "The 10-Minute Weekly Expense Review",
+  "seoTitle": "A 10-Minute Weekly Expense Review Routine | iExpenses",
+  "description": "A short weekly agenda for catching missing entries, reviewing category drift, and preparing for upcoming bills before the month gets away from you.",
+  "category": "Routines",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 7,
+  "intro": "Monthly reviews are useful, but they arrive too late to fix a problem that started three weeks earlier. A ten-minute weekly review keeps the record accurate while the details are still fresh and gives you a chance to adjust before the month is over.",
+  "sections": [
+    {
+      "heading": "Pick a fixed slot and protect it",
+      "paragraphs": [
+        "Choose a recurring time that already exists in your week: Sunday evening, Monday morning, or the end of the workday on Friday. Attach the review to an existing habit so it does not depend on motivation. Put it in the calendar as a ten-minute block, not a vague intention.",
+        "The slot should be short enough that you will actually do it. Ten minutes is enough for a weekly check when the records are mostly current. If you are catching up on a month of missing entries, treat that as a separate cleanup session. The weekly review is for maintenance, not reconstruction."
+      ]
+    },
+    {
+      "heading": "Minutes 0 to 3: empty the capture backlog",
+      "paragraphs": [
+        "Start with the receipts, notes, and screenshots you saved during the week. Add anything missing, and correct entries that were created in a hurry. Check dates, amounts, currencies, and merchant names on the entries that matter. If you used a scanner, verify the extracted total and date rather than trusting them.",
+        "Do not try to perfect every entry. Fix the obvious errors and leave a note for anything uncertain. The goal is a usable record, not an audit. If a receipt is missing, record the purchase from the card statement and mark it as unverified so you remember to check later."
+      ]
+    },
+    {
+      "heading": "Minutes 3 to 6: check category drift",
+      "paragraphs": [
+        "Look at the categories that have moved the most since last week. Ask whether the movement is expected. A grocery shop that covers two weeks, a tank of fuel, or a quarterly bill can explain a jump. Unexpected movement is the interesting part. Find the entries behind it and decide whether the category rule still fits.",
+        "This is also the moment to catch mis-categorized purchases. A supermarket charge that includes a gift should not sit in groceries if gifts are tracked separately. Correcting a few entries now is easier than explaining a strange total at month-end. Note any recurring ambiguity so you can write a better rule."
+      ]
+    },
+    {
+      "heading": "Minutes 6 to 8: look ahead at the next seven days",
+      "paragraphs": [
+        "Check the calendar for bills, renewals, and planned spending in the coming week. A subscription renewal, a school payment, or a trip can change the shape of the month. Knowing about it now prevents the surprise later. If cash is tight, this is the moment to move money deliberately rather than reactively.",
+        "Also check whether any automatic payment failed or is pending. Pending charges are easy to miss and can cause a double record if you add them manually and then import them again. Mark them clearly and reconcile after they post."
+      ],
+      "list": [
+        "Rent or mortgage and utility due dates",
+        "Subscription renewals and free-trial endings",
+        "Planned travel, events, or large purchases",
+        "Pending or failed card transactions"
+      ]
+    },
+    {
+      "heading": "Minutes 8 to 10: write one note",
+      "paragraphs": [
+        "End with one short note for the month: what changed, what you expect next week, and anything you do not want to forget. A single sentence is enough. These notes become the context for the monthly review and make the numbers easier to interpret later.",
+        "The note can also record a decision, such as pausing a subscription or moving a planned purchase to next month. Writing it down turns an intention into something the next review can check. The note is not a diary; it is a small piece of memory attached to the record."
+      ]
+    },
+    {
+      "heading": "Keep the routine flexible",
+      "paragraphs": [
+        "A missed week is not a failure. If the review slips, do a slightly longer session the following week and move on. The habit matters more than a perfect streak. If ten minutes consistently becomes thirty, simplify the record or reduce the number of categories you review each week.",
+        "Over time, the weekly review becomes the main maintenance loop and the monthly review becomes a summary. The combination is more sustainable than a single ambitious session at the end of the month. Accuracy improves because corrections happen while the source is still available."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Attach the review to a fixed weekly slot and keep it to ten minutes.",
+    "Clear the capture backlog before analyzing anything.",
+    "Check category drift and correct mis-categorized entries.",
+    "Use one short note to carry context into the monthly review."
+  ],
+  "faq": [
+    {
+      "q": "What if I have no transactions in a week?",
+      "a": "Confirm that nothing is missing, check upcoming bills, and write a short note. A quiet week still benefits from a quick coverage check."
+    },
+    {
+      "q": "Should I review every category each week?",
+      "a": "No. Focus on the categories that moved the most and the ones with upcoming bills. The rest can wait for the monthly review."
+    },
+    {
+      "q": "Can I do this monthly instead?",
+      "a": "You can, but corrections are harder and problems are discovered later. A short weekly check usually makes the monthly review faster."
+    }
+  ]
+}

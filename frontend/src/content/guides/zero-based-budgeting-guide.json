@@ -1,0 +1,82 @@
+{
+  "slug": "zero-based-budgeting-guide",
+  "title": "Zero-Based Budgeting Without the Spreadsheet Maze",
+  "seoTitle": "Zero-Based Budgeting: A Simple Step-by-Step Guide | iExpenses",
+  "description": "A plain-English explanation of zero-based budgeting, the order to fund expenses, and how to keep the method maintainable with real transaction records.",
+  "category": "Budgeting methods",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 9,
+  "intro": "Zero-based budgeting gives every unit of income a job before you spend it. Income minus assignments equals zero, not because you spend everything, but because savings, debt payments, and buffer money are assignments too. The method is powerful and easy to overcomplicate.",
+  "sections": [
+    {
+      "heading": "The core rule, stated plainly",
+      "paragraphs": [
+        "Take the money you expect to receive in a period. Assign all of it to named purposes until nothing is unassigned. Rent, food, transport, debt, savings, and a small buffer all count. The zero at the end is a check that no money is floating without a decision. It is not a requirement to spend the full amount.",
+        "The method works best when the period matches your income rhythm. If you are paid monthly, budget monthly. If you are paid weekly, budget weekly and keep a separate plan for bills that arrive monthly. Mixing rhythms is a common source of confusion, because a weekly plan can look healthy while a monthly bill is quietly building in the background."
+      ]
+    },
+    {
+      "heading": "Fund in a deliberate order",
+      "paragraphs": [
+        "Start with obligations that cannot be skipped without a penalty: housing, utilities, insurance, minimum debt payments, and required transport. Next fund savings and any extra debt payment you have committed to. Then fund flexible categories such as groceries, eating out, and entertainment. Finally assign whatever remains to a buffer or a specific goal.",
+        "The order protects the things that are expensive to miss. It also prevents the classic failure where a flexible category grows to fill the month and the savings assignment disappears. If the numbers do not stretch far enough, the order makes the tradeoff visible early instead of discovering it at the end of the month."
+      ],
+      "list": [
+        "Fixed obligations and minimum payments",
+        "Savings and planned extra debt payments",
+        "Necessary flexible spending",
+        "Optional spending",
+        "Buffer and named goals"
+      ]
+    },
+    {
+      "heading": "Use last month's records to make realistic assignments",
+      "paragraphs": [
+        "A zero-based budget built from wishes will not survive contact with a supermarket. Look at the last two or three months for each category and use the median as the starting assignment. If the number feels uncomfortable, adjust it deliberately and note why. A budget is a plan you can revise, not a prediction you have to defend.",
+        "Separate annual and irregular costs from monthly ones. Insurance, vehicle registration, school fees, and holiday spending arrive at known or roughly known times. Divide the annual amount by twelve and assign that slice each month to a sinking fund. When the bill arrives, the money is already waiting and the month does not look artificially expensive."
+      ]
+    },
+    {
+      "heading": "Keep the maintenance loop short",
+      "paragraphs": [
+        "Zero-based budgeting fails when the plan takes longer to maintain than the spending it controls. Keep the number of categories small and review the plan once a week for ten minutes. Check what posted, compare it with the assignment, and move money only when there is a real reason. Record the move so the history stays honest.",
+        "Do not rebuild the whole budget every time a category is off by a small amount. A budget is a set of estimates. The weekly review is where estimates meet reality, and the monthly review is where you decide whether the estimate itself should change. Constantly rewriting the plan destroys the feedback loop."
+      ]
+    },
+    {
+      "heading": "Handle windfalls and irregular income",
+      "paragraphs": [
+        "When extra money arrives, assign it before it blends into everyday spending. Common assignments are a buffer, a sinking fund, debt repayment, or a specific purchase. The assignment can be split, but each part should have a name and an amount. Unassigned money tends to become unremembered spending.",
+        "If income is irregular, zero-based budgeting still works, but the period should be the income event rather than the calendar month. Assign each payment as it arrives, keep fixed costs funded one month ahead where possible, and treat the buffer as a real category rather than a vague hope. The method is about giving each deposit a job, not about predicting the year."
+      ]
+    },
+    {
+      "heading": "Know when the method is helping",
+      "paragraphs": [
+        "A zero-based budget is working when you can answer three questions without opening a spreadsheet: what is already committed this month, what is still free, and what will break if income drops. It is not working when the plan becomes a second job or when every small purchase triggers a re-planning session.",
+        "Simplification is a legitimate outcome. If two categories always move together, merge them. If an assignment is always unspent, lower it and move the difference to a goal. The zero at the end should create clarity, not rigidity. A budget you can maintain for a year is more useful than a perfect plan abandoned in March."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Assign every unit of income to a named purpose, including savings and buffer money.",
+    "Fund obligations first, then savings, then flexible and optional spending.",
+    "Use median spending from real records instead of optimistic estimates.",
+    "Keep a short weekly review and avoid rebuilding the plan from scratch."
+  ],
+  "faq": [
+    {
+      "q": "Does zero-based budgeting mean I spend all my income?",
+      "a": "No. Savings and buffer money are assignments. The zero means every unit has a purpose, not that every unit is spent."
+    },
+    {
+      "q": "How is it different from a spending plan?",
+      "a": "A spending plan often lists expected expenses. Zero-based budgeting assigns every unit of income, including savings and debt, so nothing is left unaccounted for."
+    },
+    {
+      "q": "What if I forget to record a purchase?",
+      "a": "Add it during the weekly review and adjust the affected category. A small lag is normal; a month of unrecorded spending is not."
+    }
+  ]
+}

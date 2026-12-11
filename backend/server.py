@@ -7,6 +7,9 @@ import json
 import uuid
 import logging
 import httpx
+import sentry_sdk
+from sentry_sdk.integrations.fastapi import FastApiIntegration
+from sentry_sdk.integrations.logging import LoggingIntegration
 from pathlib import Path
 from pydantic import BaseModel, Field
 from typing import Optional
@@ -19,6 +22,58 @@ load_dotenv(ROOT_DIR / '.env')
 SUPABASE_URL = os.environ.get("SUPABASE_URL", "")
 SUPABASE_ANON_KEY = os.environ.get("SUPABASE_ANON_KEY", "")
 EMERGENT_LLM_KEY = os.environ.get('EMERGENT_LLM_KEY', '')
+
+# ---- Sentry (initialized before FastAPI so the integration instruments the app) ----
+SENTRY_DSN = os.environ.get(
+    "SENTRY_DSN",
+    "https://98c09eb56803ed56bdd304bbcde1ac13@o4512577117224960.ingest.us.sentry.io/4512577219526656",
+)
+SENTRY_ENABLED = os.environ.get("SENTRY_ENABLED", "true").strip().lower() not in {
+    "0", "false", "no", "off",
+}
+SENTRY_ENVIRONMENT = os.environ.get(
+    "SENTRY_ENVIRONMENT", os.environ.get("VERCEL_ENV", "production"),
+)
+SENTRY_RELEASE = os.environ.get("SENTRY_RELEASE") or os.environ.get("VERCEL_GIT_COMMIT_SHA") or None
+SENTRY_TRACES_SAMPLE_RATE = float(os.environ.get("SENTRY_TRACES_SAMPLE_RATE", "1.0"))
+SENTRY_PROFILE_SESSION_SAMPLE_RATE = float(
+    os.environ.get("SENTRY_PROFILE_SESSION_SAMPLE_RATE", "0.1")
+)
+SENTRY_DEBUG_ROUTE = os.environ.get("SENTRY_DEBUG_ROUTE", "").strip().lower() in {
+    "1", "true", "yes", "on",
+}
+
+
+def _scrub_sentry_event(event, hint):
+    """Keep request bodies and query strings out of Sentry events."""
+    request = event.get("request")
+    if isinstance(request, dict):
+        request.pop("query_string", None)
+        request.pop("data", None)
+    return event
+
+
+if SENTRY_DSN and SENTRY_ENABLED:
+    sentry_sdk.init(
+        dsn=SENTRY_DSN,
+        environment=SENTRY_ENVIRONMENT,
+        release=SENTRY_RELEASE,
+        traces_sample_rate=SENTRY_TRACES_SAMPLE_RATE,
+        profile_session_sample_rate=SENTRY_PROFILE_SESSION_SAMPLE_RATE,
+        profile_lifecycle="trace",
+        # Receipt images and expense fields must never be sent to Sentry.
+        data_collection={"user_info": False, "http_bodies": []},
+        max_request_body_size="never",
+        before_send=_scrub_sentry_event,
+        integrations=[
+            FastApiIntegration(),
+            LoggingIntegration(
+                level=logging.WARNING,
+                event_level=logging.ERROR,
+                breadcrumb_level=logging.INFO,
+            ),
+        ],
+    )
 
 app = FastAPI(title="iEXPENSES – Expense Tracker API (OCR Service)")
 api_router = APIRouter(prefix="/api")
@@ -140,6 +195,13 @@ async def ocr_receipt(inp: OCRInput, user: dict = Depends(get_current_user)):
 @api_router.get("/")
 async def root():
     return {"service": "expense-tracker-ocr", "ok": True}
+
+# Guarded deliberately: only exposed when SENTRY_DEBUG_ROUTE=1, so production has no
+# public endpoint whose job is to raise a 500.
+if SENTRY_DEBUG_ROUTE:
+    @api_router.get("/sentry-debug")
+    async def sentry_debug():
+        return 1 / 0
 
 # Include router
 app.include_router(api_router)

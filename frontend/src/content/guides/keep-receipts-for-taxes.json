@@ -1,0 +1,81 @@
+{
+  "slug": "keep-receipts-for-taxes",
+  "title": "Keeping Receipts for Tax Season Without a Paper Mountain",
+  "seoTitle": "How to Keep Receipts for Taxes: A Simple System | iExpenses",
+  "description": "A practical receipt-keeping routine for tax season: what to save, how long to keep records, how to label them, and how to store digital copies safely.",
+  "category": "Records and receipts",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 9,
+  "intro": "Tax-season receipt keeping is not about hoarding every slip. It is about being able to prove a claim if someone asks, without spending a weekend sorting a shoebox. The system needs three things: a clear rule for what to keep, a consistent place to put it, and a note explaining why it matters.",
+  "sections": [
+    {
+      "heading": "Decide what is worth keeping",
+      "paragraphs": [
+        "Keep records that support a claim you might make, a large purchase with a warranty or return window, a payment you may need to dispute, or an item your local rules require you to retain. That usually means business expenses, deductible items, charitable donations, medical costs, home-office costs, and major asset purchases. It does not mean every coffee.",
+        "Tax rules differ by country and sometimes by region, so confirm the specific retention period and documentation standard that applies to you. This guide explains a recordkeeping system, not tax advice. When a rule is unclear, keep the document longer than you think you need it and store it with a short note describing the claim it supports."
+      ]
+    },
+    {
+      "heading": "Capture the context at the moment of payment",
+      "paragraphs": [
+        "A receipt without context is weak evidence. Add the business purpose, the project or client, the people present, or the reason the purchase was necessary. For a meal, that might be a client meeting with two attendees. For equipment, it might be the project it was bought for. The note should be factual and short.",
+        "The best time to write the note is when the purchase happens, because memory fades quickly. If you use a receipt scanner, add the note to the extracted record before saving it. If you pay by card, the statement proves the amount but not the purpose. The receipt plus the note is what makes the record useful."
+      ]
+    },
+    {
+      "heading": "Use one inbox and one filing rule",
+      "paragraphs": [
+        "Create a single physical inbox for paper receipts and a single digital folder for images and PDFs. Do not create a dozen folders by merchant. File by year and, if needed, by claim type. A simple structure such as tax-year folders with subfolders for expenses, donations, and major purchases is enough for most people.",
+        "Name digital files so they can be found without opening them. A pattern like date underscore merchant underscore amount is easy to sort and search. If your scanner names files automatically, keep that name and add the same information in the record note. The goal is to find the document in under a minute during a review."
+      ],
+      "list": [
+        "One paper inbox, emptied weekly",
+        "One digital folder per tax year",
+        "A consistent file name with date, merchant, and amount",
+        "A short note explaining the claim or purpose"
+      ]
+    },
+    {
+      "heading": "Store digital copies properly",
+      "paragraphs": [
+        "A photo of a receipt is better than nothing, but a legible scan or PDF is better for long-term storage. Capture the full page, including the merchant name, date, total, tax, and payment method. Avoid cropping out the edges, because the printed details often sit near them. Keep a backup in a second location, such as an encrypted cloud folder or an external drive.",
+        "Treat receipt images as sensitive. They can contain partial card numbers, addresses, loyalty identifiers, and purchase details. Do not email a folder of receipts to yourself as the only backup. Use a storage location with access controls, and delete copies you no longer need once the retention period has passed."
+      ]
+    },
+    {
+      "heading": "Review quarterly instead of once a year",
+      "paragraphs": [
+        "A quarterly review is short and prevents the annual panic. Empty the paper inbox, check that each digital file has a note, and look for missing documents for large purchases. Confirm that recurring business costs have a record for every month. Fix problems while the source is still available.",
+        "At the same time, check your category totals against the claims you plan to make. If a category looks unusually high, find the entries that explain it. A quick review now is easier than reconstructing a year of purchases later. Mark anything unresolved so it does not disappear into the archive."
+      ]
+    },
+    {
+      "heading": "Know when to delete",
+      "paragraphs": [
+        "Keeping everything forever creates risk and clutter. Once the required retention period has passed and there is no warranty, dispute, or tax reason to keep a document, delete it according to your own routine. For paper, shred anything with account or identity information. For digital files, remove them from the primary folder and the backup.",
+        "Write the deletion date in the folder name or a simple log. A recordkeeping system that never removes anything becomes a liability rather than an asset. The useful goal is a small, legible archive that supports the claims you actually make and can be explained in a few minutes."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Keep documents that support a claim, a warranty, a dispute, or a legal requirement.",
+    "Add a short note explaining the purpose at the time of purchase.",
+    "Use one inbox and one filing rule, organized by tax year.",
+    "Review quarterly and delete records once the retention period ends."
+  ],
+  "faq": [
+    {
+      "q": "How long should I keep receipts?",
+      "a": "It depends on local rules and the type of claim. Confirm the requirement where you live and keep major asset records longer than ordinary expense receipts."
+    },
+    {
+      "q": "Are photos of receipts acceptable?",
+      "a": "They can be, if they are legible and show the merchant, date, amount, and tax. A clear scan or PDF is usually easier to store and review."
+    },
+    {
+      "q": "Do I need to keep every small purchase?",
+      "a": "No. Focus on items that support a deduction, warranty, return, dispute, or required record. Ordinary daily spending needs a transaction record, not a paper archive."
+    }
+  ]
+}

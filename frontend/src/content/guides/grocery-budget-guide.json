@@ -1,0 +1,81 @@
+{
+  "slug": "grocery-budget-guide",
+  "title": "A Grocery Budget That Survives a Real Week",
+  "seoTitle": "How to Build a Realistic Grocery Budget | iExpenses",
+  "description": "Set a grocery baseline from your own records, compare unit prices, plan around waste, and review the category without turning every shop into a spreadsheet.",
+  "category": "Everyday spending",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 9,
+  "intro": "Grocery budgets fail for ordinary reasons: the baseline was a guess, the plan ignored the household schedule, and the review happened after the food was already gone. A workable grocery budget starts with what you actually buy and changes one or two habits at a time.",
+  "sections": [
+    {
+      "heading": "Find your real baseline",
+      "paragraphs": [
+        "Pull three months of grocery transactions and calculate the monthly total and the median. Include supermarket trips, local markets, and any delivery orders that are mostly food. Exclude restaurant meals if you track them separately. The median is the number your budget should start from, because it is less distorted by a single bulk shop or holiday.",
+        "Look at the number of shopping trips as well as the total. A household that shops twice a week may spend more on impulse than one that shops once a week, even with the same list. The pattern matters because it tells you which habit to change. A budget target without a behavior change is just a wish."
+      ]
+    },
+    {
+      "heading": "Compare unit prices, not package prices",
+      "paragraphs": [
+        "The cheapest-looking package is not always the best value. Check the price per kilogram, per litre, or per item. A larger package can be cheaper per unit but create waste if the food spoils. A smaller package can cost more per unit but save money overall if it gets used completely.",
+        "Use unit prices to compare brands and sizes on the items you buy regularly. You do not need to do this for every product. Pick the ten items that make up most of your grocery spend and learn their typical unit price. That small set of anchors makes it easier to spot a real deal."
+      ]
+    },
+    {
+      "heading": "Plan meals around what you already have",
+      "paragraphs": [
+        "Before writing a shopping list, look at the fridge, freezer, and pantry. Plan two or three meals that use what is already there. This reduces duplicate purchases and waste, and it often produces the easiest savings in the whole category. The plan does not need to be elaborate; a short list of meals is enough.",
+        "Build the list in the order you walk through the store, grouping similar items together. Include a small buffer for items that are genuinely missing or on a good price. A list that is too rigid breaks on the first unplanned need, and a list that is too vague becomes a set of suggestions. Aim for a plan you can follow without checking it constantly."
+      ],
+      "list": [
+        "Check the fridge, freezer, and pantry first.",
+        "Plan meals that use existing ingredients.",
+        "Write a list grouped by store section.",
+        "Set a soft limit before you enter the store."
+      ]
+    },
+    {
+      "heading": "Track waste as part of the cost",
+      "paragraphs": [
+        "Food that is thrown away is still spending. If you buy fresh produce with good intentions and discard half of it, the effective cost is higher than the receipt suggests. Notice which items regularly go unused and adjust the quantity or the plan. A smaller weekly shop can be cheaper than a large one with waste.",
+        "You do not need to weigh every item. A simple note such as threw away half the greens is enough to reveal a pattern. After a few weeks, reduce the quantity of the items that keep spoiling. Waste reduction is often more effective than chasing small price differences."
+      ]
+    },
+    {
+      "heading": "Decide how to handle delivery and convenience",
+      "paragraphs": [
+        "Grocery delivery and prepared meals cost more than cooking from basic ingredients, but they can save time and prevent a more expensive takeaway. Treat them as a deliberate choice rather than a failure. If delivery helps you avoid restaurant spending, it may still fit the overall food budget.",
+        "Track delivery fees and markups separately from the food total when possible. A delivery order that looks reasonable can cost significantly more after fees and tips. If the total is still worth it for your schedule, keep it. The goal is an informed tradeoff, not a rule against convenience."
+      ]
+    },
+    {
+      "heading": "Review the category monthly and change one thing",
+      "paragraphs": [
+        "At the end of the month, compare the total with the baseline and look at the largest trips. Ask what drove the difference: a bulk shop, a holiday, a price increase, or more meals at home. Choose one change for next month, such as planning two meals from existing food or setting a soft limit per trip.",
+        "Do not try to optimize every part of the grocery budget at once. A single change that sticks is more valuable than a comprehensive plan that collapses. Over several months, the small changes compound into a lower average without requiring constant attention."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Start from your median grocery spending, not a guessed target.",
+    "Track unit prices for the ten items that dominate your spend.",
+    "Plan meals around food you already have to reduce waste.",
+    "Change one grocery habit per month and review the average."
+  ],
+  "faq": [
+    {
+      "q": "Should I include household items in the grocery budget?",
+      "a": "Decide one rule and keep it. Many people include basic household supplies in groceries and split out larger non-food purchases."
+    },
+    {
+      "q": "Is it worth shopping at multiple stores?",
+      "a": "Only if the savings exceed the time and transport cost. For most households, one store plus a plan is more sustainable."
+    },
+    {
+      "q": "How do I budget for rising food prices?",
+      "a": "Watch the unit prices of your staple items and review the median monthly spend. Adjust the target deliberately instead of assuming the old number still works."
+    }
+  ]
+}

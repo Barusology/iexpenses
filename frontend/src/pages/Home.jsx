@@ -1,6 +1,7 @@
 import React from "react";
 import { ArrowRight, BarChart3, Check, ReceiptText, Tags, Wallet } from "lucide-react";
 import PublicSiteLayout from "@/components/PublicSiteLayout";
+import ProductPreview from "@/components/ProductPreview";
 
 const FEATURES = [
   {
@@ -27,6 +28,13 @@ const REVIEW_STEPS = [
   "Check that the month’s major purchases and recurring bills are recorded.",
   "Compare category totals with the previous month; investigate changes rather than judging them.",
   "Choose one small adjustment or question to carry into the next month.",
+];
+
+const QUESTION_LINKS = [
+  { href: "/guides/expense-categories-that-work", label: "Choose categories you can apply" },
+  { href: "/guides/weekly-expense-review", label: "Run a 10-minute weekly review" },
+  { href: "/guides/how-to-read-spending-trends", label: "Read spending trends honestly" },
+  { href: "/guides/keep-receipts-for-taxes", label: "Keep receipts for tax season" },
 ];
 
 export default function Home() {
@@ -88,6 +96,39 @@ export default function Home() {
         </aside>
       </section>
 
+      <section className="border-t border-hairline py-14 sm:py-16">
+        <div className="grid gap-8 md:grid-cols-[0.85fr_1.15fr] md:items-center">
+          <div>
+            <p className="kicker mb-3">See it before you sign up</p>
+            <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">
+              A public look at the tracker.
+            </h2>
+            <p className="mt-4 leading-7 text-ink-2">
+              The product tour shows the dashboard, receipt scanning flow, and category analytics
+              with sample records. No account or bank connection is needed to look around.
+            </p>
+            <ul className="mt-5 space-y-2.5 text-sm leading-6 text-ink-2">
+              <li className="flex gap-3">
+                <Check className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "var(--brand)" }} aria-hidden="true" />
+                Monthly overview with category and weekly views
+              </li>
+              <li className="flex gap-3">
+                <Check className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "var(--brand)" }} aria-hidden="true" />
+                Receipt scan with a verification step
+              </li>
+              <li className="flex gap-3">
+                <Check className="mt-0.5 h-4 w-4 shrink-0" style={{ color: "var(--brand)" }} aria-hidden="true" />
+                Spending trends with the transactions underneath
+              </li>
+            </ul>
+            <a href="/demo" className="mt-6 inline-flex items-center gap-2 font-semibold" style={{ color: "var(--brand)" }}>
+              Open the product tour <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+          </div>
+          <ProductPreview variant="dashboard" />
+        </div>
+      </section>
+
       <section className="border-t border-hairline py-14 sm:py-18">
         <div className="max-w-2xl">
           <p className="kicker mb-3">What you can do</p>
@@ -133,6 +174,18 @@ export default function Home() {
           <a href="/expense-tracking-guide" className="inline-flex items-center gap-2 font-semibold" style={{ color: "var(--brand)" }}>
             Read the complete step-by-step guide <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
+          <div className="grid gap-2 pt-2 sm:grid-cols-2">
+            {QUESTION_LINKS.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                className="flex items-center justify-between gap-3 rounded-xl border border-hairline bg-surface-1 px-4 py-3 text-sm font-medium text-ink-2 hover:text-ink-1"
+              >
+                {link.label}
+                <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+              </a>
+            ))}
+          </div>
         </div>
       </section>
 

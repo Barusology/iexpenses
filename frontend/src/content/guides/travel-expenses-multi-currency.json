@@ -1,0 +1,81 @@
+{
+  "slug": "travel-expenses-multi-currency",
+  "title": "Tracking Travel Expenses Across Currencies",
+  "seoTitle": "How to Track Travel Expenses in Multiple Currencies | iExpenses",
+  "description": "Keep a useful travel spending record across currencies: record the original amount, choose a conversion rule, handle receipts abroad, and reconcile after the trip.",
+  "category": "Everyday spending",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 9,
+  "intro": "Travel spending is hard to compare because the numbers arrive in different currencies, the exchange rate moves, and receipts are easy to lose. A few decisions made before departure keep the record useful enough to review when you return.",
+  "sections": [
+    {
+      "heading": "Decide the reporting currency before you leave",
+      "paragraphs": [
+        "Choose the currency you use for your main budget and record every converted total in that currency. Keep the original amount and currency in the entry as well. The converted amount makes the trip comparable with your normal spending; the original amount makes the receipt verifiable and helps if a refund or dispute arises.",
+        "Write down the conversion rule you will use: the card issuer's rate, a daily reference rate, or a fixed trip rate. A fixed rate is easier but less accurate. The card rate is usually the most accurate for what you actually paid, but it may not appear until the statement posts. Choose one rule and note it so the totals are not a mix of methods."
+      ]
+    },
+    {
+      "heading": "Record the original amount and the converted amount",
+      "paragraphs": [
+        "Every travel entry should answer two questions: what did I pay in the local currency, and what did it cost in my reporting currency. If your tracker supports multiple currencies, use it. If it does not, put the original amount in the note and enter the converted amount in the main field. The note is what makes the converted number explainable later.",
+        "Be consistent about fees. A card foreign transaction fee is part of the cost, so either include it in the converted amount or record it as a separate fee entry. If you use an ATM, the withdrawal fee and any exchange markup belong in the record too. Ignoring fees makes the trip look cheaper than it was."
+      ],
+      "list": [
+        "Original amount and currency",
+        "Converted amount in your reporting currency",
+        "Conversion rule and date",
+        "Card or ATM fees, recorded explicitly"
+      ]
+    },
+    {
+      "heading": "Capture receipts while they are still readable",
+      "paragraphs": [
+        "Photograph receipts before they fade, get crumpled, or disappear into a bag. Include the merchant name, date, total, tax, and currency. If the receipt is in a language you do not read, the numbers and date are still the important part. A photo plus a short note is enough for most personal records.",
+        "Do not wait until the end of the trip to enter everything. A short daily session keeps amounts fresh and makes it easier to notice a missing receipt while you can still request a copy. If a receipt is unavailable, record the purchase from the card statement and mark it as unverified."
+      ]
+    },
+    {
+      "heading": "Set a daily or category budget in one currency",
+      "paragraphs": [
+        "A travel budget is easiest to manage in one currency, even if you spend in several. Set a daily target in your reporting currency and convert it to the local currency for the day. This gives you a number to compare with actual spending without doing mental arithmetic at every purchase.",
+        "Separate the trip into categories that match your normal review: accommodation, transport, food, activities, shopping, and other. The category totals are what make the trip comparable with everyday life. A single travel total is useful for the trip, but it does not tell you where the money went."
+      ]
+    },
+    {
+      "heading": "Reconcile with the statement after you return",
+      "paragraphs": [
+        "Card conversions can differ from the rate you used while traveling. After the statement posts, compare a sample of entries with the actual charges. If the difference is material, update the converted amounts and note the adjustment. A small difference is normal and does not require rewriting the whole trip.",
+        "Check for duplicate entries, missing tips, and pending charges that posted later. Travel is a common time for duplicate records because a purchase may be entered from a receipt and again from a statement. Reconcile before the trip records blend into the next month."
+      ]
+    },
+    {
+      "heading": "Close the trip with a short summary",
+      "paragraphs": [
+        "At the end of the trip, write a short summary: total spent, the largest categories, what was worth the cost, and what you would do differently. This is more useful than a single total because it connects the spending to the experience. It also gives you a reference for planning the next trip.",
+        "Keep the trip records together so they can be reviewed later. If you travel for work, separate business and personal expenses from the start. The record is easier to use when the categories and notes reflect the purpose of the trip rather than a single undifferentiated travel bucket."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Choose a reporting currency and a conversion rule before departure.",
+    "Keep both the original amount and the converted amount.",
+    "Include card and ATM fees in the trip cost.",
+    "Reconcile a sample of entries with the statement after the trip."
+  ],
+  "faq": [
+    {
+      "q": "Which exchange rate should I use?",
+      "a": "The card issuer's posted rate is usually the most accurate for what you paid. If you need a daily record, use one reference rate consistently and note it."
+    },
+    {
+      "q": "Should I record foreign transaction fees separately?",
+      "a": "Yes, or include them in the converted total. Either way, make the fee visible so the trip cost is accurate."
+    },
+    {
+      "q": "How do I handle cash in another currency?",
+      "a": "Record the local amount and the converted value using the same rule. Keep ATM withdrawal fees as separate entries."
+    }
+  ]
+}

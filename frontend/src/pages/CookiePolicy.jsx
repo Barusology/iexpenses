@@ -48,9 +48,14 @@ export default function CookiePolicy() {
                     <td className="p-3">Loaded only after you select Accept.</td>
                   </tr>
                   <tr>
+                    <th scope="row" className="p-3 font-semibold text-ink-1">Monitoring</th>
+                    <td className="p-3">Sentry records error and performance diagnostics so failures can be found and fixed. It may keep a session identifier in browser storage.</td>
+                    <td className="p-3">Active for service reliability; not used for advertising.</td>
+                  </tr>
+                  <tr>
                     <th scope="row" className="p-3 font-semibold text-ink-1">Advertising</th>
-                    <td className="p-3">Google AdSense may measure and serve ads on the homepage and expense guide.</td>
-                    <td className="p-3">Loaded only after you select Accept and only on those content pages.</td>
+                    <td className="p-3">Google AdSense is included only on public guide and article pages.</td>
+                    <td className="p-3">Included only on those content pages; ad personalization follows your choice and Google’s settings.</td>
                   </tr>
                 </tbody>
               </table>
@@ -71,12 +76,14 @@ export default function CookiePolicy() {
             <h2 className="font-display text-xl font-bold text-ink-1">Third-party technologies</h2>
             <p className="mt-2">
               If you accept, Google Analytics may receive usage information across the
-              site, while PostHog analytics and session recording are enabled only on the
-              public homepage and expense guide. Google AdSense may use cookies or similar
-              identifiers to serve, measure, and personalize ads, subject to your settings
-              and applicable requirements. Exact identifiers and their lifetimes are
-              managed by these providers and may change. Google’s advertising choices are
-              available at{" "}
+              site, while PostHog analytics and session recording are enabled only on
+              public content pages. Google AdSense is included on the guide library and
+              guide articles and may use cookies or similar identifiers to serve, measure,
+              and personalize ads, subject to your settings and applicable requirements.
+              Sentry may receive error and performance diagnostics and may use browser
+              storage for a session identifier; it is not used for advertising. Exact
+              identifiers and their lifetimes are managed by these providers and may
+              change. Google’s advertising choices are available at{" "}
               <a className="underline" href="https://myadcenter.google.com/" target="_blank" rel="noreferrer">
                 Google My Ad Center
               </a>

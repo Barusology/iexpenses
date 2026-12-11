@@ -31,6 +31,7 @@
     "@radix-ui/react-toggle": "1.1.6",
     "@radix-ui/react-toggle-group": "1.1.7",
     "@radix-ui/react-tooltip": "1.2.4",
+    "@sentry/react": "11.26.0",
     "@supabase/supabase-js": "^2.110.7",
     "@tanstack/react-query": "5.56.2",
     "axios": "1.21.0",
@@ -63,7 +64,7 @@
   },
   "scripts": {
     "start": "craco start",
-    "build": "craco build",
+    "build": "node ../scripts/generate-seo.cjs && craco build && node ../scripts/install-prerender-browser.cjs && node ../scripts/prerender.cjs build build",
     "test": "craco test"
   },
   "browserslist": {
@@ -83,6 +84,7 @@
     "@craco/craco": "7.1.0",
     "@emergentbase/visual-edits": "https://assets.emergent.sh/npm/emergentbase-visual-edits-1.0.13.tgz",
     "@eslint/js": "9.23.0",
+    "@sparticuz/chromium": "^158.0.1",
     "@types/lodash": "4.17.24",
     "ajv": "^8.20.0",
     "autoprefixer": "10.4.20",
@@ -93,6 +95,7 @@
     "eslint-plugin-react": "7.37.4",
     "eslint-plugin-react-hooks": "5.2.0",
     "globals": "15.15.0",
+    "playwright": "^1.65.1",
     "postcss": "8.5.32",
     "tailwindcss": "3.4.17"
   },

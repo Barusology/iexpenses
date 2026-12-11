@@ -1,0 +1,109 @@
+{
+  "slug": "expense-tracking-mistakes",
+  "title": "Ten Expense Tracking Mistakes and How to Fix Them",
+  "seoTitle": "10 Common Expense Tracking Mistakes (and Fixes) | iExpenses",
+  "description": "The habits that make expense records unreliable, from over-categorizing to ignoring cash, with a practical fix for each one.",
+  "category": "Fundamentals",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 9,
+  "intro": "Most tracking systems do not fail because the app is wrong. They fail because a small habit makes the record incomplete or inconsistent, and the monthly review becomes a source of confusion instead of clarity. These are the mistakes I see most often, with a fix for each.",
+  "sections": [
+    {
+      "heading": "Mistake 1: building a category list you cannot apply",
+      "paragraphs": [
+        "A long list of precise categories feels organized until every purchase becomes a decision. People start guessing, then stop recording. Fix it by cutting the list to six to nine broad groups and adding a single other category. Split a category later only when you repeatedly need the extra detail.",
+        "A category list should make the next entry faster, not slower. If you hesitate for more than a few seconds, the list is too granular or the rules are unclear. Write down the rule for the two or three purchases that cause the most doubt."
+      ]
+    },
+    {
+      "heading": "Mistake 2: recording only card spending",
+      "paragraphs": [
+        "Card transactions are easy to capture, so they dominate the record. Cash, transfers, and money paid by someone else can disappear. The result is a history that overstates card categories and understates everything else. Fix it with a weekly wallet count and a short cash capture habit.",
+        "Shared expenses create a similar gap. If one person pays a bill and another reimburses, the full amount and the reimbursement both need to be recorded. Otherwise the category total reflects the net payment rather than the actual cost."
+      ]
+    },
+    {
+      "heading": "Mistake 3: treating a scanner as verified data",
+      "paragraphs": [
+        "Receipt OCR is a first pass. It can confuse a subtotal with a total, misread a date, or pick the wrong category. Saving the suggestion without checking it puts an error into the record that may not be noticed for months. Fix it by verifying the amount, date, and currency before saving.",
+        "Keep the source receipt until the entry is confirmed. If the image is blurred or the total is ambiguous, enter the values manually. A slower correct entry is better than a fast wrong one that distorts the monthly review."
+      ]
+    },
+    {
+      "heading": "Mistake 4: changing categories every month",
+      "paragraphs": [
+        "A category list that changes constantly makes comparisons meaningless. This month's groceries are not comparable with last month's if half the items moved to a new category. Fix it by reviewing the taxonomy quarterly and recording any change in the monthly note.",
+        "When a change is necessary, apply it from the start of the next period and note it clearly. Do not retroactively re-categorize the whole year unless you have a specific reason. Consistency is more valuable than a theoretically better list."
+      ],
+      "list": [
+        "Review categories quarterly, not monthly.",
+        "Record taxonomy changes in the monthly note.",
+        "Apply a change from the first day of the next period.",
+        "Avoid retroactive re-categorization without a clear reason."
+      ]
+    },
+    {
+      "heading": "Mistake 5: recording purchases long after they happen",
+      "paragraphs": [
+        "Delayed entry leads to missing details, guessed dates, and a backlog that feels overwhelming. Fix it by capturing the amount and purpose immediately, even if the category or merchant is added later. A rough entry is easier to correct than a blank space.",
+        "Set a weekly review to process the backlog. If the backlog consistently takes more than twenty minutes, the capture method is too complicated. Simplify the fields you require at the moment of purchase and add the rest during the review."
+      ]
+    },
+    {
+      "heading": "Mistake 6: confusing estimates with facts",
+      "paragraphs": [
+        "An estimated amount is useful, but it should be labeled as an estimate. Mixing guesses with verified values makes the total look more precise than it is. Fix it by marking uncertain entries and checking them against a statement or receipt when possible.",
+        "The same rule applies to dates. A purchase may be dated when it was authorized, posted, or paid. Choose a consistent rule and note exceptions. If a date is unknown, use the best available evidence and mark it."
+      ]
+    },
+    {
+      "heading": "Mistake 7: ignoring fees, tips, and refunds",
+      "paragraphs": [
+        "Fees and tips are part of the cost. Refunds reduce it. If they are left out, the category total is wrong in both directions. Fix it by recording fees as part of the purchase or as a separate entry, and by recording refunds as their own entry rather than editing the original amount.",
+        "For travel, card and ATM fees can be a meaningful part of the trip. For restaurants, a tip can change the effective cost significantly. A consistent rule for both keeps the totals comparable across months."
+      ]
+    },
+    {
+      "heading": "Mistake 8: using one unusual month as a forecast",
+      "paragraphs": [
+        "A month with a trip, a repair, or an annual bill is a poor basis for a normal budget. Fix it by separating fixed, flexible, and one-time costs, and by using a three-month average for the flexible categories. Compare the same month a year ago when possible.",
+        "One unusual month is still useful information. It just answers a different question. The mistake is assuming the next month will look the same without checking whether the cause is likely to repeat."
+      ]
+    },
+    {
+      "heading": "Mistake 9: making the review too ambitious",
+      "paragraphs": [
+        "A monthly review that requires an hour of analysis will be skipped. Fix it by limiting the review to coverage, the largest category changes, and one question for next month. The weekly review handles corrections; the monthly review handles the summary.",
+        "If the review is still too long, reduce the number of categories you examine. Focus on the ones that matter to a current decision. A short review that happens every month is more valuable than a comprehensive one that happens twice a year."
+      ]
+    },
+    {
+      "heading": "Mistake 10: treating the record as a verdict",
+      "paragraphs": [
+        "A spending record describes what happened. It does not decide whether a choice was good or bad. When the review becomes a source of guilt, people stop looking at it. Fix it by asking specific questions instead of making global judgments.",
+        "The most useful question is usually what changed and why. That question leads to a concrete follow-up. A tracker can organize the evidence, but the decision about what to do with it belongs to you and depends on circumstances the record does not contain."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Keep the category list small enough to apply without hesitation.",
+    "Record cash, shared expenses, fees, tips, and refunds explicitly.",
+    "Verify scanner output before saving it.",
+    "Use a short, repeatable review instead of an ambitious analysis session."
+  ],
+  "faq": [
+    {
+      "q": "What is the most common tracking mistake?",
+      "a": "Incomplete coverage. Card spending is recorded while cash, shared expenses, or reimbursements are missed, which makes the totals misleading."
+    },
+    {
+      "q": "How do I fix a backlog of unrecorded purchases?",
+      "a": "Process it in small sessions, using statements and receipts, and mark uncertain entries. Then simplify the capture habit so the backlog does not return."
+    },
+    {
+      "q": "Should I re-categorize old transactions?",
+      "a": "Only with a clear reason. Changing historical categories breaks comparisons. Apply new rules from the next period and note the change."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "envelope-budgeting-guide",
+  "title": "Envelope Budgeting in a Card-Paying World",
+  "seoTitle": "Envelope Budgeting: A Practical Guide for Card Spending | iExpenses",
+  "description": "How to adapt the classic cash envelope method to debit cards, subscriptions, and digital records without carrying a folder of notes.",
+  "category": "Budgeting methods",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 8,
+  "intro": "Envelope budgeting is simple on paper: divide your spending money into named envelopes, spend only what is inside each one, and stop when the envelope is empty. The method still works in a card-paying world, but it needs a few adjustments so the envelope balance matches reality.",
+  "sections": [
+    {
+      "heading": "What the envelope method is really doing",
+      "paragraphs": [
+        "The envelopes are not the point. The point is a hard limit that is visible before you spend. Cash makes that limit physical, which is why the method is memorable. A digital version works the same way if the remaining balance is easy to check at the moment of purchase and does not quietly borrow from another category.",
+        "The method is best for flexible spending: groceries, eating out, transport, entertainment, and personal shopping. Fixed obligations such as rent, insurance, and loan payments should be funded first and left outside the envelope system. Trying to fit a mortgage into a weekly envelope adds anxiety without improving the decision."
+      ]
+    },
+    {
+      "heading": "Set envelope amounts from your own records",
+      "paragraphs": [
+        "Do not invent envelope amounts from a percentage rule. Open the last three months of transactions and calculate the median spend for each flexible category. The median is more stable than the average because one unusual month will not distort it. Use that number as the starting envelope, not as a target you feel you should hit.",
+        "If three months of records do not exist, start with a rough estimate and label it as provisional. Track for a full month, then reset the envelopes using what actually happened. A budget built on guesses usually fails in week two, when the numbers feel arbitrary and the first overage feels like proof the method does not work."
+      ],
+      "list": [
+        "Add up take-home income for the period.",
+        "Fund rent, utilities, insurance, debt payments, and savings first.",
+        "Assign the remaining flexible money to named envelopes.",
+        "Keep a small buffer envelope for surprises you can predict but not date."
+      ]
+    },
+    {
+      "heading": "Make the remaining balance visible",
+      "paragraphs": [
+        "The biggest failure in digital envelope budgeting is hidden balances. If checking the envelope requires opening a spreadsheet, logging in, and doing subtraction, you will not do it at the checkout. Put the envelope totals somewhere you already look: a notes widget, a pinned card in your tracker, or a weekly printed summary.",
+        "Update the envelope after each purchase or at the end of each day. A once-a-week update can work if you keep receipts and avoid large unrecorded spending, but the longer the gap, the easier it is to overspend without noticing. The update should take less than a minute per entry, or the habit will not survive a busy week."
+      ]
+    },
+    {
+      "heading": "Decide what happens when an envelope runs out",
+      "paragraphs": [
+        "Write the refill rule before it happens. Three options are common: stop spending in that category until the next period, move money from another flexible envelope, or record the overage as debt to yourself and reduce next period's amount. Each rule teaches something different. The important part is that the rule is deliberate.",
+        "Moving money between envelopes is not cheating if it is recorded. It becomes a problem only when it is invisible. A short note such as moved 20 from entertainment to groceries keeps the history honest and shows which category is consistently under pressure. That pattern is often the most useful output of the whole method."
+      ]
+    },
+    {
+      "heading": "Handle cards, subscriptions, and shared bills",
+      "paragraphs": [
+        "Card payments do not need separate envelopes for every merchant. Use one envelope per purpose and let the card be the payment method. The record needs the category, amount, date, and a recognizable merchant name. If two people share an account, agree on who updates the shared envelopes and how often, otherwise both people will assume the other one did it.",
+        "Subscriptions are the easiest place for envelope budgets to leak. A renewal can post automatically and push a category over its limit before anyone notices. List recurring charges separately, note the billing date, and fund them as fixed costs rather than hoping they fit inside a flexible envelope. Review the list every quarter for services you no longer use."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Envelopes are a visibility tool: the limit must be easy to see before you spend.",
+    "Set amounts from your median spending, not from a generic percentage.",
+    "Decide the refill rule before an envelope runs out.",
+    "Keep subscriptions and fixed bills outside flexible envelopes."
+  ],
+  "faq": [
+    {
+      "q": "Do I need actual cash envelopes?",
+      "a": "No. A digital envelope with a visible remaining balance works if you update it consistently and do not borrow from other categories without recording it."
+    },
+    {
+      "q": "What if my income changes every month?",
+      "a": "Fund fixed costs and savings first, then divide what remains. Keep a buffer envelope and reset the amounts each time income arrives."
+    },
+    {
+      "q": "Is envelope budgeting the same as zero-based budgeting?",
+      "a": "They overlap. Envelope budgeting limits flexible categories. Zero-based budgeting assigns every unit of income to a purpose, including savings and fixed costs."
+    }
+  ]
+}

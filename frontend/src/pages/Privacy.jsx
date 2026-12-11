@@ -39,7 +39,8 @@ export default function Privacy() {
               <li>
                 <strong className="text-ink-1">Technical and usage information:</strong>{" "}
                 browser and device details, page visits, and product interactions processed
-                by the analytics tools configured for the site.
+                by the analytics tools configured for the site, plus error and performance
+                diagnostics used to keep the service reliable.
               </li>
             </ul>
           </section>
@@ -52,7 +53,15 @@ export default function Privacy() {
               receipt-recognition service for extraction; extracted values should be
               reviewed before saving. Google Analytics is loaded only if you accept
               optional cookies. PostHog analytics and session recording are limited to
-              the public homepage and guide and also require consent.
+              the public content pages and also require consent.
+            </p>
+            <p className="mt-2">
+              Sentry is used for error and performance monitoring on the website and API.
+              It may receive error messages, stack traces, browser and device metadata,
+              performance timings, and release or environment identifiers. Request bodies
+              and receipt images are not sent to Sentry, user identity collection is
+              disabled, and OAuth callback query strings are removed before events are
+              transmitted. Sentry is not used for advertising.
             </p>
             <p className="mt-2">
               These providers process information under their own terms and privacy
@@ -64,14 +73,17 @@ export default function Privacy() {
           <section>
             <h2 className="font-display text-xl font-bold text-ink-1">Advertising and cookies</h2>
             <p className="mt-2">
-              Google AdSense is loaded only after you accept optional cookies and only on
-              the public homepage and expense-tracking guide, where publisher content is
-              provided. It is not loaded on sign-in, sign-up, dashboard, transaction,
-              analytics, profile, privacy, or cookie-policy pages. Google and its partners
-              may use cookies or similar technologies to deliver, measure, and personalize
-              ads as permitted by your settings and applicable requirements. PostHog
-              session recording is also limited to those public content pages and is not
-              enabled on authenticated expense screens.
+              Google AdSense is used only on public content pages: the guide library,
+              individual guide articles, the receipt-scanner explainer, and the
+              expense-tracking guide. The AdSense library is included in those pages so ads
+              can be requested there. It is not included on the homepage, sign-in, sign-up,
+              dashboard, transaction, analytics, profile, about, contact, terms, privacy, or
+              cookie-policy pages. Google and its partners may use cookies or similar
+              technologies to deliver, measure, and personalize ads as permitted by your
+              settings and applicable requirements. Your cookie choice is used to control
+              optional analytics and advertising personalization. PostHog session recording
+              is also limited to those public content pages and is not enabled on
+              authenticated expense screens.
             </p>
             <p className="mt-2">
               You can review or change Google ad personalization settings at{" "}

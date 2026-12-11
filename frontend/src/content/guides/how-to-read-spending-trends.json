@@ -1,0 +1,80 @@
+{
+  "slug": "how-to-read-spending-trends",
+  "title": "How to Read Your Spending Trends Without Fooling Yourself",
+  "seoTitle": "How to Read Spending Trends and Charts | iExpenses",
+  "description": "A guide to reading monthly spending totals, category mix, rolling averages, and seasonality so a chart informs a decision instead of causing panic.",
+  "category": "Analysis",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 9,
+  "intro": "A spending chart is a picture of the records you entered, not a verdict on your choices. Reading it well means asking what changed, whether the change is real, and whether it is likely to repeat. Those three questions turn a monthly total into something you can use.",
+  "sections": [
+    {
+      "heading": "Start with coverage, not the total",
+      "paragraphs": [
+        "Before comparing months, check whether the records are complete. A lower total can simply mean a missing week. Look for gaps in dates, unusually few entries, and large recurring bills that did not appear. If coverage differs between two months, the comparison is not apples to apples, no matter how precise the chart looks.",
+        "A simple coverage check is to count the number of days with at least one entry and compare that with the previous period. You do not need an entry every day, but a sudden drop in activity is a reason to check the source records. Correct the gap before drawing a conclusion from the total."
+      ]
+    },
+    {
+      "heading": "Separate the total into fixed, flexible, and one-time costs",
+      "paragraphs": [
+        "A single total hides very different kinds of spending. Fixed costs such as rent, insurance, and subscriptions are predictable. Flexible costs such as groceries and transport vary with use. One-time costs such as a repair, a trip, or an annual bill are not part of the normal rhythm. Reading them together makes every month look volatile.",
+        "Split the month into those three groups and compare each one separately. If fixed costs are flat and flexible costs moved, the question is about behavior or prices. If one-time costs explain the difference, the month may be unusual but not a trend. This split is usually more informative than a category pie chart on its own."
+      ],
+      "list": [
+        "Fixed: rent, utilities, insurance, subscriptions, loan payments",
+        "Flexible: groceries, eating out, transport, shopping, entertainment",
+        "One-time: repairs, travel, annual fees, gifts, medical events"
+      ]
+    },
+    {
+      "heading": "Use rolling averages to see through noise",
+      "paragraphs": [
+        "A three-month rolling average smooths out a single unusual month. Compare the current three-month average with the previous three-month average, not just this month with last month. The difference is slower to appear but more likely to reflect a real change in routine.",
+        "Rolling averages are especially useful for categories with lumpy timing, such as utilities in extreme weather or groceries when you shop in bulk. They are less useful for a deliberate one-time decision, such as a planned trip. Match the method to the question. The point is not to make every line flat; it is to avoid mistaking noise for a signal."
+      ]
+    },
+    {
+      "heading": "Look for seasonality before calling something a trend",
+      "paragraphs": [
+        "Many categories follow a calendar. Heating and cooling costs, school expenses, holidays, and travel often repeat at the same time each year. A rise in December may be normal. A rise in a month that is usually quiet deserves more attention. Compare with the same month a year ago when you have enough history.",
+        "If you do not yet have a year of records, note the season in the entry or the monthly review. A short line such as annual insurance renewal or winter heating is enough. Over time, those notes become the context that prevents a chart from being misread."
+      ]
+    },
+    {
+      "heading": "Beware the chart traps",
+      "paragraphs": [
+        "Axis truncation makes small differences look dramatic. A bar chart that starts at a high number instead of zero exaggerates changes. A pie chart with fifteen categories is hard to read and hides the fact that several slices are tiny. A line chart with irregular gaps implies continuity that the records may not support.",
+        "Use charts to locate questions, then read the underlying transactions. The chart tells you where to look; it does not tell you why. If a category spike catches your eye, open the entries in that category and identify the specific purchases. That is where the useful explanation usually lives."
+      ]
+    },
+    {
+      "heading": "End with one question and one check",
+      "paragraphs": [
+        "After reading the trends, write one question and one check for the next month. A question might be: did the grocery increase come from prices, a bulk shop, or more meals at home. A check might be: confirm that the annual insurance payment is recorded in the right month. Both are small and specific.",
+        "The goal is not to optimize every category. It is to understand what happened well enough to make a deliberate choice. Some months will be expensive for good reasons. A useful trend review leaves you with a clearer question, not a feeling of guilt and a list of rules you will abandon."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Check record coverage before comparing totals.",
+    "Separate fixed, flexible, and one-time costs.",
+    "Use three-month rolling averages to reduce noise.",
+    "Read the underlying transactions before acting on a chart spike."
+  ],
+  "faq": [
+    {
+      "q": "Why does my spending look higher every month?",
+      "a": "Check coverage and one-time costs first. A missing week in an earlier month or a new annual bill can create an apparent trend."
+    },
+    {
+      "q": "Should I compare month to month or year to year?",
+      "a": "Both, for different questions. Month to month shows recent changes; year to year accounts for seasonality and annual bills."
+    },
+    {
+      "q": "Which chart is most useful?",
+      "a": "A category breakdown plus a rolling total is usually enough. The best chart is the one that leads you to a specific transaction you can examine."
+    }
+  ]
+}

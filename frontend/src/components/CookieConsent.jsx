@@ -26,9 +26,9 @@ export default function CookieConsent() {
         <div className="max-w-xl">
           <h2 className="font-display text-lg font-bold">Your cookie choices</h2>
           <p className="mt-1 text-sm leading-6 text-ink-2">
-            Essential storage keeps sign-in and your preferences working. With your
-            permission, Google Analytics and advertising cookies may be used; AdSense
-            loads only on our public content pages. Read the{" "}
+            Essential storage keeps sign-in, your preferences, and error monitoring
+            working. With your permission, Google Analytics and advertising cookies may be
+            used; AdSense loads only on our public content pages. Read the{" "}
             <a className="underline" href="/cookies">cookie policy</a>.
           </p>
         </div>

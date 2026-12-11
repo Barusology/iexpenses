@@ -15,6 +15,16 @@
       "has": [{ "type": "host", "value": "iexpenses.vercel.app" }],
       "destination": "https://iexpenses.xyz/:path+",
       "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/guides",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/guides/:path*",
+      "permanent": true
     }
   ],
   "rewrites": [

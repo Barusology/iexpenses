@@ -23,8 +23,12 @@ import Guides from "@/pages/Guides";
 import TrackWithoutBankLinking from "@/pages/guides/TrackWithoutBankLinking";
 import ReceiptOrganizationTips from "@/pages/guides/ReceiptOrganizationTips";
 import MonthlySpendingCheckIn from "@/pages/guides/MonthlySpendingCheckIn";
+import GuideArticle from "@/pages/guides/GuideArticle";
 import ReceiptScanner from "@/pages/ReceiptScanner";
 import About from "@/pages/About";
+import Contact from "@/pages/Contact";
+import Terms from "@/pages/Terms";
+import Demo from "@/pages/Demo";
 import SeoHead from "@/components/SeoHead";
 import { PageTransition } from "@/components/motion";
 import {
@@ -74,8 +78,12 @@ function AppRoutes() {
       <Route path="/guides/track-expenses-without-bank-linking" element={<TrackWithoutBankLinking />} />
       <Route path="/guides/receipt-organization-tips" element={<ReceiptOrganizationTips />} />
       <Route path="/guides/monthly-spending-check-in" element={<MonthlySpendingCheckIn />} />
+      <Route path="/guides/:slug" element={<GuideArticle />} />
       <Route path="/receipt-scanner" element={<ReceiptScanner />} />
+      <Route path="/demo" element={<Demo />} />
       <Route path="/about" element={<About />} />
+      <Route path="/contact" element={<Contact />} />
+      <Route path="/terms" element={<Terms />} />
       <Route path="/expense-tracking-guide" element={<ExpenseTrackingGuide />} />
       <Route path="/privacy" element={<Privacy />} />
       <Route path="/cookies" element={<CookiePolicy />} />

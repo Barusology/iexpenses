@@ -4,6 +4,34 @@ import {
   shouldLoadAdsense,
   shouldLoadPostHog,
 } from "./sitePolicy";
+import { GUIDES, guidePath } from "../content/guides";
+
+const CONTENT_ROUTES = [
+  "/guides",
+  "/guides/track-expenses-without-bank-linking",
+  "/guides/receipt-organization-tips",
+  "/guides/monthly-spending-check-in",
+  "/receipt-scanner",
+  "/expense-tracking-guide",
+  ...GUIDES.map((guide) => guidePath(guide.slug)),
+];
+
+const NON_CONTENT_ROUTES = [
+  "/",
+  "/demo",
+  "/about",
+  "/contact",
+  "/terms",
+  "/privacy",
+  "/cookies",
+  "/login",
+  "/signup",
+  "/dashboard",
+  "/transactions",
+  "/analytics",
+  "/profile",
+  "/unknown",
+];
 
 describe("public page policy", () => {
   test("canonical origin is the live custom domain, not a deployment host", () => {
@@ -14,60 +42,35 @@ describe("public page policy", () => {
     );
   });
 
-  test.each(["/", "/expense-tracking-guide"])(
-    "allows AdSense on publisher-content page %s",
-    (path) => {
-      expect(shouldLoadAdsense(path)).toBe(true);
-    },
-  );
-
-  test.each([
-    "/guides",
-    "/guides/track-expenses-without-bank-linking",
-    "/guides/receipt-organization-tips",
-    "/guides/monthly-spending-check-in",
-    "/receipt-scanner",
-    "/about",
-  ])("indexes public editorial page %s", (path) => {
-    expect(getPageMetadata(path).index).toBe(true);
+  test("every article has its own canonical path and metadata", () => {
+    for (const guide of GUIDES) {
+      const metadata = getPageMetadata(guidePath(guide.slug));
+      expect(metadata.path).toBe(guidePath(guide.slug));
+      expect(metadata.title).toBe(guide.seoTitle);
+      expect(metadata.description).toBe(guide.description);
+      expect(metadata.index).toBe(true);
+    }
   });
 
-  test.each([
-    "/guides",
-    "/guides/track-expenses-without-bank-linking",
-    "/guides/receipt-organization-tips",
-    "/guides/monthly-spending-check-in",
-    "/receipt-scanner",
-  ])("allows content analytics on %s", (path) => {
+  test.each(CONTENT_ROUTES)("allows AdSense and analytics on content page %s", (path) => {
     expect(shouldLoadAdsense(path)).toBe(true);
     expect(shouldLoadPostHog(path)).toBe(true);
   });
 
-  test.each(["/", "/expense-tracking-guide"])(
-    "allows PostHog only on publisher-content page %s",
-    (path) => {
-      expect(shouldLoadPostHog(path)).toBe(true);
-    },
-  );
-
-  test.each([
-    "/privacy",
-    "/cookies",
-    "/about",
-    "/login",
-    "/signup",
-    "/dashboard",
-    "/transactions",
-    "/analytics",
-    "/profile",
-    "/unknown",
-  ])("does not load AdSense on non-content page %s", (path) => {
+  test.each(NON_CONTENT_ROUTES)("does not load AdSense on %s", (path) => {
     expect(shouldLoadAdsense(path)).toBe(false);
     expect(shouldLoadPostHog(path)).toBe(false);
   });
 
-  test.each(["/login", "/signup", "/dashboard", "/transactions", "/analytics", "/profile"])(
-    "marks private or navigation page %s as noindex",
+  test.each(["/login", "/signup", "/about", "/contact", "/terms"])(
+    "allows indexing on crawlable page %s",
+    (path) => {
+      expect(getPageMetadata(path).index).toBe(true);
+    },
+  );
+
+  test.each(["/dashboard", "/transactions", "/analytics", "/profile", "/unknown"])(
+    "marks private or unknown page %s as noindex",
     (path) => {
       expect(getPageMetadata(path).index).toBe(false);
     },
@@ -78,5 +81,6 @@ describe("public page policy", () => {
       "/expense-tracking-guide",
     );
     expect(shouldLoadAdsense("/expense-tracking-guide/")).toBe(true);
+    expect(shouldLoadAdsense("/guides/weekly-expense-review/")).toBe(true);
   });
 });

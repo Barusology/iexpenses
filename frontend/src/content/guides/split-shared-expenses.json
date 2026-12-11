@@ -1,0 +1,81 @@
+{
+  "slug": "split-shared-expenses",
+  "title": "Splitting Shared Expenses Without Losing the Record",
+  "seoTitle": "How to Track Shared Household Expenses and Reimbursements | iExpenses",
+  "description": "A clear method for splitting rent, bills, groceries, and group purchases so your expense history reflects who actually paid and who was reimbursed.",
+  "category": "Everyday spending",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 8,
+  "intro": "Shared expenses are a recordkeeping problem before they are a money problem. If one person pays the rent, another pays the utilities, and a third buys the groceries, a single combined total tells you nothing about who owes what. A small amount of structure prevents most disputes.",
+  "sections": [
+    {
+      "heading": "Choose the splitting basis before the month starts",
+      "paragraphs": [
+        "Common bases are equal shares, proportional to income, or usage-based for things like electricity. There is no universally correct choice. What matters is that everyone agrees on the rule and knows when it will be reviewed. Write the rule down in a shared note so it does not have to be reconstructed later.",
+        "If the rule changes mid-month, record the date of the change. A rent split that changes when someone moves in should not be applied retroactively to the whole month without a note. Clear boundaries make the arithmetic defensible and reduce the chance of a disagreement about memory."
+      ]
+    },
+    {
+      "heading": "Record the full payment, then the reimbursement",
+      "paragraphs": [
+        "When one person pays a shared bill, record the full amount as an expense. When the others reimburse their share, record those as separate entries, not as a discount on the original. This keeps the household total accurate and shows the cash flow. If the reimbursements are netted silently, the category total understates the real cost.",
+        "Give reimbursements a recognizable category or note. A category named reimbursements or a note such as share of electricity from Alex is enough. At the end of the month, the original expense minus reimbursements should equal your true share. If it does not, the missing piece is usually an unrecorded transfer."
+      ],
+      "list": [
+        "Record the full shared expense under the correct category.",
+        "Record each reimbursement as its own entry.",
+        "Use a consistent note naming the person and purpose.",
+        "Reconcile the net share at the end of the month."
+      ]
+    },
+    {
+      "heading": "Keep a simple running balance",
+      "paragraphs": [
+        "A running balance between two people is easier than a chain of one-off transfers. Each shared expense adds to the balance; each payment reduces it. At a set interval, settle the balance with one transfer. This avoids a dozen small payments and makes the history easier to read.",
+        "Keep the balance in a shared place both people can see. Update it when a shared expense is added or a payment is made. A balance that lives only in one person's memory is not a balance; it is a source of quiet resentment. The tool can be a spreadsheet, a notes app, or a shared ledger feature if your tracker supports one."
+      ]
+    },
+    {
+      "heading": "Handle recurring bills separately from one-off purchases",
+      "paragraphs": [
+        "Recurring shared bills such as rent, internet, and utilities are predictable. Put them on a schedule and confirm the amount each month. One-off shared purchases such as furniture, a group gift, or a holiday booking should be recorded when they happen and agreed before the purchase when the amount is significant.",
+        "For recurring bills, decide who pays the provider and how the others reimburse. For one-off purchases, decide who buys and how the cost is split. The two situations have different failure modes: recurring bills drift when the payer changes, while one-off purchases drift when the split is assumed rather than stated."
+      ]
+    },
+    {
+      "heading": "Make the records readable for everyone",
+      "paragraphs": [
+        "Use names and dates that another person can understand. A note such as half of November internet is clearer than a generic transfer. If the records are shared, agree on categories and naming so the totals mean the same thing to everyone. A small amount of consistency prevents a long reconciliation conversation.",
+        "Do not include sensitive personal details in a shared note. The purpose and amount are enough. If a shared record is visible to more people than necessary, review the access. Shared expense tracking should clarify money, not expose unrelated personal spending."
+      ]
+    },
+    {
+      "heading": "Reconcile monthly and close the loop",
+      "paragraphs": [
+        "At the end of the month, compare the shared expenses with the reimbursements and settle the balance. Check that every recurring bill was recorded, that each reimbursement appears once, and that the split rule was applied consistently. Fix errors while the statements are still available.",
+        "A short monthly reconciliation is more effective than an annual reconstruction. It also gives everyone a chance to raise a concern before it becomes a pattern. The goal is not perfect accounting; it is a shared record that both people can trust without relitigating every purchase."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Agree on the splitting rule and write it down before the month starts.",
+    "Record the full expense and the reimbursement separately.",
+    "Keep a running balance and settle it at a fixed interval.",
+    "Reconcile shared records monthly while statements are available."
+  ],
+  "faq": [
+    {
+      "q": "Should reimbursements reduce the expense total?",
+      "a": "Record them separately. Netting them silently hides the true cost and makes the shared total harder to audit."
+    },
+    {
+      "q": "How should we split rent if incomes differ?",
+      "a": "Choose equal, proportional, or another rule that everyone accepts. The important part is agreeing in advance and documenting changes."
+    },
+    {
+      "q": "What is the simplest way to track a shared balance?",
+      "a": "A single running balance with one settlement transfer per month is usually simpler than many small payments."
+    }
+  ]
+}

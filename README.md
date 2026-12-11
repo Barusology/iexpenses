@@ -152,6 +152,47 @@ This app depends on external services for authentication and OCR processing. In 
 - Database permissions are restricted to the least privilege needed
 - CORS is restricted to approved frontend origins
 
+## Error and Performance Monitoring (Sentry)
+
+Sentry is initialized in both halves of the app:
+
+- **Backend:** `backend/server.py` initializes the Python SDK before `FastAPI()`. The FastAPI integration captures errors and traces, and ERROR-level logs become Sentry events.
+- **Frontend:** `frontend/src/index.js` initializes `@sentry/react` with browser tracing, failed HTTP request capture, and an error boundary.
+
+The project DSN is configured as the default. Override it or disable it with:
+
+```env
+SENTRY_DSN=...
+SENTRY_ENVIRONMENT=production
+SENTRY_RELEASE=<commit-sha>
+SENTRY_TRACES_SAMPLE_RATE=1.0
+SENTRY_PROFILE_SESSION_SAMPLE_RATE=0.1
+SENTRY_ENABLED=true
+```
+
+Frontend build-time settings (CRA only exposes `REACT_APP_*`):
+
+```env
+REACT_APP_SENTRY_DSN=...
+REACT_APP_SENTRY_ENVIRONMENT=production
+REACT_APP_SENTRY_TRACES_SAMPLE_RATE=0.2
+REACT_APP_SENTRY_RELEASE=<commit-sha>
+REACT_APP_SENTRY_ENABLED=true
+```
+
+Request bodies, receipt images, user identity, and query strings are excluded. Sentry is used for diagnostics only, not advertising.
+
+Verify the backend integration while the debug flag is set:
+
+```bash
+SENTRY_DEBUG_ROUTE=1 uvicorn server:app --port 8000
+curl http://localhost:8000/api/sentry-debug
+```
+
+That raises a 500, sends an error to Sentry, and produces a trace. Unset `SENTRY_DEBUG_ROUTE` afterward; the route is not registered without it. On Windows PowerShell, set it with `$env:SENTRY_DEBUG_ROUTE="1"`.
+
+The frontend SDK is disabled in development and automated browsers by default. Set `REACT_APP_SENTRY_ENABLED=true` to exercise it locally.
+
 ## Features in Detail
 
 ### Expense Management

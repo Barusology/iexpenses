@@ -1,0 +1,80 @@
+{
+  "slug": "50-30-20-budget-rule",
+  "title": "The 50/30/20 Rule: A Reality Check",
+  "seoTitle": "50/30/20 Budget Rule Explained with Real Examples | iExpenses",
+  "description": "What the 50/30/20 budget actually covers, how to calculate it from take-home pay, and how to adapt it when housing or debt makes the split unrealistic.",
+  "category": "Budgeting methods",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 8,
+  "intro": "The 50/30/20 rule divides take-home income into needs, wants, and savings. It is a useful starting shape because it is memorable. It becomes harmful only when it is treated as a rule instead of a diagnostic, especially in cities where housing alone can exceed half of take-home pay.",
+  "sections": [
+    {
+      "heading": "What each bucket is supposed to contain",
+      "paragraphs": [
+        "Needs are obligations you would struggle to avoid: housing, utilities, groceries, basic transport, insurance, minimum debt payments, and necessary healthcare. Wants are discretionary: dining out, entertainment, travel, unused subscriptions, and upgrades. Savings includes emergency funds, retirement contributions, investments, and extra debt payments above the minimum.",
+        "The boundaries are where most arguments start. A phone plan can be a need; the premium upgrade is a want. A car needed for work is a need; a newer car is a want. The rule does not resolve these questions. It simply forces you to name your answer and keep it consistent from month to month."
+      ]
+    },
+    {
+      "heading": "Calculate from take-home pay, not gross salary",
+      "paragraphs": [
+        "Use the amount that actually reaches your account after tax and mandatory deductions. If you contribute to a retirement plan through payroll, you can count that contribution as savings rather than adding it back to income, but choose one method and stay with it. Mixing gross income with net spending makes the percentages meaningless.",
+        "Write the three numbers down and compare them with three months of actual transactions. Most people find that their real split is not 50/30/20, and that is the useful part. The gap between the rule and reality shows where the pressure is: housing, transport, food, or a set of small recurring charges that never felt large individually."
+      ]
+    },
+    {
+      "heading": "Adapt the percentages instead of forcing them",
+      "paragraphs": [
+        "If housing and essential bills take 65 percent of take-home pay, a 50 percent needs target is not achievable without moving, changing jobs, or sharing costs. Forcing the number produces a budget that is wrong on day one. A more honest split might be 65/20/15 for a season, with a plan to revisit when a lease ends or income changes.",
+        "The same applies to debt. If minimum payments plus groceries already exceed half of income, the priority is stability, not a textbook ratio. Track the split for two or three months, then choose a target that requires a real but achievable change. A five-point shift that holds for a year is worth more than a twenty-point plan abandoned in six weeks."
+      ],
+      "list": [
+        "Needs: rent or mortgage, utilities, groceries, insurance, transport, minimum debt payments",
+        "Wants: dining out, entertainment, travel, hobbies, upgrades",
+        "Savings: emergency fund, retirement, investments, extra debt repayment"
+      ]
+    },
+    {
+      "heading": "Use the rule as a question generator",
+      "paragraphs": [
+        "Instead of asking whether you are a 50/30/20 person, ask which bucket is out of line and why. If wants are high, the next question is which wants are worth their cost. If savings are low, ask whether the gap is income, fixed costs, or leakage. The rule gives you a vocabulary for the conversation; it does not give you the answer.",
+        "A useful monthly exercise is to calculate the three totals and write one sentence about each. For example: needs stayed flat, wants rose because of two concert tickets, savings missed the target by a small amount. That sentence is more actionable than a percentage, because it connects the number to a specific event."
+    ]
+    },
+    {
+      "heading": "Watch for the fixed-cost creep",
+      "paragraphs": [
+        "The most common long-term failure is fixed-cost creep. A subscription, a higher phone plan, a storage unit, or a car payment becomes normal and quietly raises the needs bucket. Because these charges are predictable, they disappear from attention. Review recurring charges every quarter and ask whether each one still earns its place.",
+        "When a fixed cost rises, something else has to give unless income rises too. Decide the tradeoff at the moment of the change, not at the end of the month. If you accept a higher housing cost, note which category will absorb the difference. That single note prevents the slow drift that makes budgets feel impossible."
+      ]
+    },
+    {
+      "heading": "Test it for three months before judging it",
+      "paragraphs": [
+        "One month is too noisy. Annual bills, travel, and irregular income can make any split look broken. Run the calculation for three months, using the same definitions each time. Look at the trend rather than a single ratio. If needs are stable, wants are intentional, and savings are positive, the exact percentages matter less than the direction.",
+        "The rule is a starting framework, not a scorecard. Its value is that it makes tradeoffs visible early. Once you know your real split, you can replace the generic percentages with targets that reflect your obligations and priorities. The tracker records what happened; the framework helps you decide what to ask next."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Calculate the split from take-home pay and keep your definitions consistent.",
+    "Treat 50/30/20 as a starting shape, not a pass-or-fail rule.",
+    "Adapt the percentages when housing or debt makes the standard split unrealistic.",
+    "Review fixed costs quarterly because they creep upward quietly."
+  ],
+  "faq": [
+    {
+      "q": "Is 50/30/20 based on gross or net income?",
+      "a": "Use take-home pay after tax and mandatory deductions. If you count payroll retirement contributions as savings, stay consistent every month."
+    },
+    {
+      "q": "What if rent is more than 50 percent of my income?",
+      "a": "Adapt the split for your situation and set a realistic target. A plan you can maintain is more useful than a textbook ratio you cannot meet."
+    },
+    {
+      "q": "Do minimum debt payments count as needs?",
+      "a": "Yes. Extra payments above the minimum belong in savings, because they improve your financial position rather than only meeting an obligation."
+    }
+  ]
+}

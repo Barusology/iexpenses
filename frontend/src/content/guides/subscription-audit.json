@@ -1,0 +1,82 @@
+{
+  "slug": "subscription-audit",
+  "title": "A Subscription Audit You Can Finish in One Sitting",
+  "seoTitle": "How to Audit Subscriptions and Recurring Charges | iExpenses",
+  "description": "Find every recurring charge, judge whether each one is still worth its price, and set a review cadence that prevents quiet renewals from draining your budget.",
+  "category": "Routines",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 8,
+  "intro": "Subscriptions are designed to be forgotten. Small monthly charges blend into the background, annual renewals arrive without ceremony, and free trials convert silently. An audit is not about cancelling everything. It is about knowing what you pay for and deciding which charges still earn their place.",
+  "sections": [
+    {
+      "heading": "Build the inventory before judging anything",
+      "paragraphs": [
+        "Search three months of transactions for repeating merchants and similar amounts. Include app stores, streaming services, software, memberships, cloud storage, domain renewals, and insurance add-ons. Add anything you know about that has not appeared yet, such as an annual plan that renews later in the year.",
+        "For each charge, record the merchant, amount, billing cycle, next renewal date, payment method, and what the service is for. The purpose column is important. A charge with no recognizable purpose is a candidate for cancellation even if the amount is small. An annual plan should be converted to a monthly equivalent so it can be compared fairly."
+      ]
+    },
+    {
+      "heading": "Separate essential from optional",
+      "paragraphs": [
+        "Some recurring charges are infrastructure: phone service, internet, insurance, cloud backup, or software you use for work. Others are entertainment, convenience, or aspirational purchases. Group them before deciding. Cutting a work tool to save a small amount can cost more in time; keeping a streaming service you never watch is pure leakage.",
+        "Be honest about usage. A service you open twice a year is not essential just because it was useful once. A service you use daily may be worth more than its price suggests. The audit is a usage review, not a popularity contest. Look at the last month of actual use, not the intention you had when you signed up."
+      ]
+    },
+    {
+      "heading": "Calculate the annual cost, not just the monthly price",
+      "paragraphs": [
+        "A charge of a few units per month feels small. Multiply it by twelve and compare it with the things you value. Several small subscriptions can add up to a meaningful annual amount. The purpose is not to shame the total but to make the tradeoff visible.",
+        "Annual plans often offer a discount but require a larger commitment. Compare the annual price with twelve monthly payments, then ask whether you are likely to use the service for the full year. A discount on something you cancel after two months is not a saving. A slightly higher monthly price can be worth the flexibility."
+      ],
+      "list": [
+        "Merchant and what the service does",
+        "Monthly amount and annual equivalent",
+        "Billing cycle and next renewal date",
+        "Last time you actually used it",
+        "Keep, downgrade, pause, or cancel"
+      ]
+    },
+    {
+      "heading": "Act on the decision before the next renewal",
+      "paragraphs": [
+        "An audit that ends with a list but no action changes nothing. Cancel or downgrade the services you decided to drop, and confirm the cancellation in writing or with a screenshot. Check whether the cancellation takes effect immediately or at the end of the period. Note the date so a surprise renewal does not catch you off guard.",
+        "For services you keep, check the payment method and renewal date. If a card expires, a renewal can fail at an inconvenient time. If a price has increased, contact the provider and ask about available plans. A short conversation is often more effective than switching to a new service."
+      ]
+    },
+    {
+      "heading": "Handle family and shared plans",
+      "paragraphs": [
+        "Shared plans need a named owner and a clear payment arrangement. If one person pays and others reimburse, record the reimbursement as its own transaction rather than reducing the original charge. Otherwise the category total hides who actually paid and how much the household spent.",
+        "Check whether a shared plan still fits the group. When someone leaves, the price per person changes. When someone joins, the plan may need an upgrade. Review shared subscriptions at the same time as the rest so the group does not discover a price change after it has already renewed."
+      ]
+    },
+    {
+      "heading": "Set a quarterly cadence",
+      "paragraphs": [
+        "A full audit once a quarter is enough for most people. Add a quick monthly check of new charges and upcoming renewals. The monthly check catches trials that converted and services added on impulse. The quarterly audit handles the deeper question of whether each service still belongs.",
+        "Keep the inventory in the same place as your expense records so it is easy to update. A recurring charge that is not in the inventory is the one that will surprise you. The goal is not a perfect list; it is a habit of looking before the renewal happens."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Inventory recurring charges before deciding what to cut.",
+    "Compare annual cost and actual usage, not the monthly price alone.",
+    "Cancel or downgrade before the next renewal and confirm the effective date.",
+    "Review new charges monthly and run a full audit quarterly."
+  ],
+  "faq": [
+    {
+      "q": "How often should I audit subscriptions?",
+      "a": "A quick check monthly and a full audit quarterly works for most people. Annual plans should be checked at least a month before renewal."
+    },
+    {
+      "q": "Should I cancel annual plans I use occasionally?",
+      "a": "Compare the annual price with the value you get. If you would not pay the full amount today for another year, consider pausing or switching to monthly."
+    },
+    {
+      "q": "How do I record a shared subscription?",
+      "a": "Record the full charge and record reimbursements separately. This keeps the household total accurate and shows who actually paid."
+    }
+  ]
+}

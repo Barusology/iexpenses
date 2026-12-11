@@ -1,0 +1,85 @@
+{
+  "slug": "expense-categories-that-work",
+  "title": "Expense Categories That Actually Work",
+  "seoTitle": "How to Choose Expense Categories That Work | iExpenses",
+  "description": "A practical method for designing an expense category list you can apply in seconds, with rules for borderline purchases and examples for common households.",
+  "category": "Fundamentals",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "readMinutes": 9,
+  "intro": "Most expense trackers fail at the same place: the category list. Too many categories and every purchase becomes a small decision. Too few and the monthly summary tells you nothing useful. The right list is the smallest set of groups that answers the questions you actually ask about your money.",
+  "sections": [
+    {
+      "heading": "Start with the questions, not the categories",
+      "paragraphs": [
+        "Before you name a single category, write down three questions you want your records to answer. Good examples are: how much did I spend eating away from home, did my recurring bills change, and how much did travel cost this year. Vague goals like track everything produce vague categories. Specific questions produce a list you can apply without thinking.",
+        "A useful test is to imagine reading the monthly summary a year from now. If a category would not change a decision, a conversation, or a plan, it probably does not need to exist. Categories are a lens, not an archive. The transaction note is where you preserve detail; the category is where you make comparison possible."
+      ]
+    },
+    {
+      "heading": "Use a starter set of six to nine groups",
+      "paragraphs": [
+        "For most people, a workable first list looks like this: housing, groceries, eating out, transport, bills and subscriptions, health, shopping, and a catch-all called other. If you have children, add childcare or school costs. If you run a business from home, add a separate work category so personal and business spending never mix. That is enough to start.",
+        "The catch-all matters more than people expect. A category called other is not a failure; it is a pressure valve that keeps you moving when a purchase does not fit. Review the other bucket once a month. If the same kind of purchase keeps landing there, that is your signal to create a new category, not to force the purchase into the wrong one."
+      ],
+      "list": [
+        "Housing: rent, mortgage interest, repairs, home insurance",
+        "Groceries: supermarket food and household basics",
+        "Eating out: restaurants, cafes, delivery, work lunches",
+        "Transport: fuel, transit passes, parking, rideshare, vehicle upkeep",
+        "Bills and subscriptions: utilities, phone, internet, streaming, software",
+        "Health: pharmacy, appointments, dental, fitness memberships",
+        "Shopping: clothing, electronics, home goods, gifts",
+        "Other: anything you cannot place confidently in one pass"
+      ]
+    },
+    {
+      "heading": "Write rules for borderline purchases",
+      "paragraphs": [
+        "Ambiguity is what makes a category list collapse. A supermarket trip that includes shampoo, a birthday card, and a ready meal could belong in groceries, shopping, or gifts. Decide the rule in advance. One common approach is to categorize by the main purpose of the trip and note the exceptions. Another is to split the receipt when the amounts are large enough to matter.",
+        "Write two or three rules and keep them visible for the first month. For example: a purchase counts as groceries if more than half the total is food; delivery charges follow the restaurant category; annual fees are recorded in the month they are paid. The rule itself matters less than applying it consistently, because consistency is what makes month-to-month comparisons honest."
+      ]
+    },
+    {
+      "heading": "Separate recurring costs from variable ones",
+      "paragraphs": [
+        "A single shopping category that contains both a monthly phone bill and a one-off furniture purchase will look erratic even when nothing unusual happened. Consider a bills and subscriptions category for predictable charges, and keep discretionary shopping separate. This makes it easier to answer whether your fixed costs are stable before you look at the flexible ones.",
+        "Recurring costs deserve names you recognize. If three streaming services are bundled under entertainment, a price increase is easy to miss. If each subscription has a clear merchant name and a note, an audit takes minutes. The category does not have to be one per service, but the record should make the renewal visible."
+      ]
+    },
+    {
+      "heading": "Split a category only when it earns the extra work",
+      "paragraphs": [
+        "Adding a category has a cost: every future entry now requires a decision. Split a category when you repeatedly ask a question it cannot answer. If you keep wondering how much of your eating-out spending is coffee, create a coffee category and move on. If the split is idle curiosity, leave it alone.",
+        "A practical threshold is five or more entries a month in a category where a meaningful split exists. Below that, the extra detail rarely changes a decision. Above it, the split can reveal a pattern worth acting on. Revisit the list quarterly rather than redesigning it every month; frequent taxonomy changes destroy comparability."
+      ]
+    },
+    {
+      "heading": "Keep the taxonomy stable and review the other bucket",
+      "paragraphs": [
+        "At the end of each month, look at the categories with the largest totals and the other bucket. Ask two questions: does any category contain purchases that should be separated, and does any category contain almost nothing that belongs together. Adjust slowly, note the change in the review, and apply the new rule from the first day of the next period.",
+        "A category list is a tool, not a moral statement. A large eating-out total is information, not evidence of bad behavior. The goal is to make your own spending legible so you can ask better questions. Once the list is stable, the monthly review becomes a five-minute read instead of an annual archaeology project."
+      ]
+    }
+  ],
+  "takeaways": [
+    "Choose categories from the questions you want answered, not from a generic template.",
+    "Six to nine broad groups plus an other bucket is enough to begin.",
+    "Write explicit rules for borderline purchases and apply them consistently.",
+    "Split a category only when the extra detail changes a decision."
+  ],
+  "faq": [
+    {
+      "q": "How many expense categories should I use?",
+      "a": "Start with six to nine broad groups. Add a category only when you repeatedly need the extra detail to answer a real question."
+    },
+    {
+      "q": "What should go in an other category?",
+      "a": "Anything you cannot place confidently in one pass. Review it monthly and create a new category if the same kind of purchase keeps appearing there."
+    },
+    {
+      "q": "Should I categorize by merchant or by purpose?",
+      "a": "By purpose. A supermarket can sell groceries, household goods, and gifts. The purpose is what makes the monthly comparison meaningful."
+    }
+  ]
+}
