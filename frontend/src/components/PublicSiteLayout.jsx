@@ -1,7 +1,7 @@
 import React from "react";
 import { Wallet } from "lucide-react";
 
-export default function PublicSiteLayout({ children }) {
+export default function PublicSiteLayout({ children, showProductHuntBadge = false }) {
   return (
     <div className="min-h-screen bg-surface-0 text-ink-1">
       <a
@@ -84,6 +84,82 @@ export default function PublicSiteLayout({ children }) {
               <a className="hover:text-ink-1" href="/cookies">Cookie policy</a>
             </nav>
           </div>
+          {showProductHuntBadge && (
+            <div className="mt-8">
+              <div
+                style={{
+                  fontFamily:
+                    '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+                  border: "1px solid rgb(224, 224, 224)",
+                  borderRadius: 12,
+                  padding: 20,
+                  maxWidth: 500,
+                  background: "rgb(255, 255, 255)",
+                  boxShadow: "rgba(0, 0, 0, 0.05) 0px 2px 8px",
+                }}
+              >
+                <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 12 }}>
+                  <img
+                    alt="iExpenses"
+                    src="https://ph-files.imgix.net/8e2dca64-5aec-4e61-8e3c-8e0f416b0a1e.svg?auto=compress,format&codec=mozjpeg&cs=strip&fit=crop&h=80&w=80"
+                    style={{ width: 64, height: 64, borderRadius: 8, objectFit: "cover", flexShrink: 0 }}
+                  />
+                  <div style={{ flex: "1 1 0%", minWidth: 0 }}>
+                    <h3
+                      style={{
+                        margin: 0,
+                        fontSize: 18,
+                        fontWeight: 600,
+                        color: "rgb(26, 26, 26)",
+                        lineHeight: 1.3,
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                        whiteSpace: "nowrap",
+                      }}
+                    >
+                      iExpenses
+                    </h3>
+                    <p
+                      style={{
+                        margin: "4px 0px 0px",
+                        fontSize: 14,
+                        color: "rgb(102, 102, 102)",
+                        lineHeight: 1.4,
+                        overflow: "hidden",
+                        textOverflow: "ellipsis",
+                        display: "-webkit-box",
+                        WebkitLineClamp: 2,
+                        WebkitBoxOrient: "vertical",
+                      }}
+                    >
+                      Scan receipts with AI and track personal expenses
+                    </p>
+                  </div>
+                </div>
+                <a
+                  href="https://www.producthunt.com/products/iexpenses?embed=true&utm_source=embed&utm_medium=post_embed"
+                  target="_blank"
+                  rel="noopener"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: 4,
+                    marginTop: 12,
+                    padding: "8px 16px",
+                    background: "rgb(255, 97, 84)",
+                    color: "rgb(255, 255, 255)",
+                    textDecoration: "none",
+                    borderRadius: 9999,
+                    fontSize: 16,
+                    fontWeight: 600,
+                    lineHeight: 1.5,
+                  }}
+                >
+                  Check it out on Product Hunt →
+                </a>
+              </div>
+            </div>
+          )}
         </div>
       </footer>
     </div>

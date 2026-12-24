@@ -39,7 +39,7 @@ const QUESTION_LINKS = [
 
 export default function Home() {
   return (
-    <PublicSiteLayout>
+    <PublicSiteLayout showProductHuntBadge>
       <section className="grid gap-10 py-16 md:grid-cols-[1.2fr_0.8fr] md:items-center md:py-24">
         <div>
           <p className="kicker mb-4">A clearer view of everyday spending</p>
