@@ -162,9 +162,9 @@
       "canonical": "https://iexpenses.xyz/login",
       "title": "Sign In to iExpenses | Personal Expense Tracker",
       "description": "Sign in to iExpenses to record purchases, scan receipts, and review your monthly spending records.",
-      "index": true,
+      "index": false,
       "ads": false,
-      "sitemap": true,
+      "sitemap": false,
       "priority": 0.3,
       "changefreq": "yearly",
       "lastmod": "2026-12-10"
@@ -174,9 +174,9 @@
       "canonical": "https://iexpenses.xyz/signup",
       "title": "Create a Free iExpenses Account | Personal Expense Tracker",
       "description": "Create a free iExpenses account to track expenses, scan receipts with AI OCR, and review category spending trends.",
-      "index": true,
+      "index": false,
       "ads": false,
-      "sitemap": true,
+      "sitemap": false,
       "priority": 0.3,
       "changefreq": "yearly",
       "lastmod": "2026-12-10"
@@ -311,7 +311,7 @@
       "sitemap": true,
       "priority": 0.7,
       "changefreq": "monthly",
-      "lastmod": "2026-12-10"
+      "lastmod": "2026-12-27"
     },
     {
       "path": "/guides/travel-expenses-multi-currency",

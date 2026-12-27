@@ -135,9 +135,9 @@
       "path": "/login",
       "title": "Sign In to iExpenses | Personal Expense Tracker",
       "description": "Sign in to iExpenses to record purchases, scan receipts, and review your monthly spending records.",
-      "index": true,
+      "index": false,
       "ads": false,
-      "sitemap": true,
+      "sitemap": false,
       "priority": 0.3,
       "changefreq": "yearly"
     },
@@ -145,9 +145,9 @@
       "path": "/signup",
       "title": "Create a Free iExpenses Account | Personal Expense Tracker",
       "description": "Create a free iExpenses account to track expenses, scan receipts with AI OCR, and review category spending trends.",
-      "index": true,
+      "index": false,
       "ads": false,
-      "sitemap": true,
+      "sitemap": false,
       "priority": 0.3,
       "changefreq": "yearly"
     }

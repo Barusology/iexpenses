@@ -20,8 +20,11 @@ export default function CookiePolicy() {
             <p className="mt-2">
               iEXPENSES uses browser storage and, when you consent, cookies or similar
               technologies. Essential storage supports sign-in, remembers your display
-              theme, and saves your cookie choice. Optional analytics and advertising
-              technologies are not loaded unless you select Accept.
+              theme, and saves your cookie choice. Optional analytics technologies are not
+              loaded unless you select Accept. Public guide pages include the Google AdSense
+              script so ads can be served there. In the EEA and the UK, Google's consent
+              message handles ad consent; elsewhere, selecting Reject requests
+              non-personalized ads.
             </p>
           </section>
 
@@ -55,7 +58,7 @@ export default function CookiePolicy() {
                   <tr>
                     <th scope="row" className="p-3 font-semibold text-ink-1">Advertising</th>
                     <td className="p-3">Google AdSense is included only on public guide and article pages.</td>
-                    <td className="p-3">Included only on those content pages; ad personalization follows your choice and Google’s settings.</td>
+                    <td className="p-3">Included only on those content pages; in the EEA and UK Google's consent message handles ad consent, and elsewhere Reject requests non-personalized ads.</td>
                   </tr>
                 </tbody>
               </table>
@@ -79,7 +82,8 @@ export default function CookiePolicy() {
               site, while PostHog analytics and session recording are enabled only on
               public content pages. Google AdSense is included on the guide library and
               guide articles and may use cookies or similar identifiers to serve, measure,
-              and personalize ads, subject to your settings and applicable requirements.
+              and personalize ads, subject to your settings and applicable requirements. In
+              the EEA and the UK, Google's consent message is used to collect ad consent.
               Sentry may receive error and performance diagnostics and may use browser
               storage for a session identifier; it is not used for advertising. Exact
               identifiers and their lifetimes are managed by these providers and may

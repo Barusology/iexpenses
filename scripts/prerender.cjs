@@ -53,7 +53,14 @@ const ADSENSE_CLIENT = "ca-pub-5817549134036094";
 // Google's preferred placement: one async snippet in <head>. It is added only to
 // routes marked ads:true in seo/routes-meta.json (public guide/content pages).
 // Login, signup, and all authenticated app screens never receive it.
+// Ads load immediately on public content pages. Google's Privacy & messaging
+// message handles ad consent in the EEA and the UK; elsewhere, request
+// non-personalized ads only when this visitor chose Reject (and allow
+// personalization when they chose Accept). Must run before adsbygoogle.js.
+const AD_CONSENT_SNIPPET =
+  `    <script>(function(){var c=null;try{c=localStorage.getItem("iexpenses-cookie-consent")}catch(e){}if(c==="rejected"){(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=1}else if(c==="accepted"){(window.adsbygoogle=window.adsbygoogle||[]).requestNonPersonalizedAds=0}})();</script>\n`;
 const ADSENSE_SNIPPET =
+  AD_CONSENT_SNIPPET +
   `    <script async id="google-adsense-script" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}" crossorigin="anonymous"></script>\n`;
 const MIME = {
   ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css",
@@ -113,6 +120,7 @@ const LINKS = ROUTES.map((r) => ({ path: r.path, label: r.title.split("|")[0].tr
         el.setAttribute("content", val);
       };
       setMeta("name", "description", r.description);
+      setMeta("name", "robots", r.index ? "index, follow" : "noindex, nofollow");
       setMeta("property", "og:title", r.title);
       setMeta("property", "og:description", r.description);
       setMeta("property", "og:url", r.canonical);
@@ -136,15 +144,23 @@ const LINKS = ROUTES.map((r) => ({ path: r.path, label: r.title.split("|")[0].tr
 
     let finalHtml = html;
     if (r.ads) {
-      if (!/adsbygoogle\.js/i.test(finalHtml)) {
-        finalHtml = finalHtml.replace("</head>", `${ADSENSE_SNIPPET}</head>`);
-      }
+      // Drop any AdSense tag the app injected at runtime so the single static head
+      // snippet (which sets the Reject/Accept flag before adsbygoogle.js) is used.
+      finalHtml = finalHtml.replace(
+        /<script\b[^>]*\bsrc=["'][^"']*adsbygoogle\.js[^"']*["'][^>]*>\s*<\/script>/gi,
+        "",
+      );
+      finalHtml = finalHtml.replace("</head>", `${ADSENSE_SNIPPET}</head>`);
     } else if (/adsbygoogle\.js/i.test(finalHtml)) {
       console.log(`FAIL  ${r.path}: AdSense snippet found on a non-content page`);
       failures++;
     }
     if (r.ads && !/adsbygoogle\.js/i.test(finalHtml)) {
       console.log(`FAIL  ${r.path}: missing AdSense snippet in <head>`);
+      failures++;
+    }
+    if (r.ads && !/requestNonPersonalizedAds/.test(finalHtml)) {
+      console.log(`FAIL  ${r.path}: missing AdSense consent snippet before adsbygoogle.js`);
       failures++;
     }
 
@@ -164,6 +180,13 @@ const LINKS = ROUTES.map((r) => ({ path: r.path, label: r.title.split("|")[0].tr
     const flag = words < MIN_WORDS ? "WARN " : "ok   ";
     console.log(`${flag} ${r.path}  ->  ${path.relative(process.cwd(), target)}  (${words} visible words${words < MIN_WORDS ? ", thin: add real content to this page" : ""})`);
   }
+
+  // Signed-in screens get an empty app shell; unknown addresses get a real 404 page.
+  const shell = sourceHtml
+    .replace(/<link rel="canonical"[^>]*>/i, "")
+    .replace(/<meta name="robots"[^>]*>/i, '<meta name="robots" content="noindex, nofollow" />');
+  fs.writeFileSync(path.join(outDir, "app.html"), shell);
+  fs.writeFileSync(path.join(outDir, "404.html"), shell.replace(/<title>[^<]*<\/title>/i, "<title>Page Not Found | iExpenses</title>"));
 
   await browser.close();
   server.close();

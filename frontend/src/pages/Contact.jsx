@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowRight, ExternalLink } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import PublicSiteLayout from "@/components/PublicSiteLayout";
 
 const BEFORE = [
@@ -10,8 +10,6 @@ const BEFORE = [
 ];
 
 export default function Contact() {
-  const issuesUrl = "https://github.com/Barusology/iexpenses/issues";
-
   return (
     <PublicSiteLayout>
       <article className="mx-auto max-w-3xl py-12 sm:py-16">
@@ -22,28 +20,22 @@ export default function Contact() {
           </h1>
           <p className="mt-5 text-lg leading-8 text-ink-2">
             iExpenses is a small project operated by Barusology INITIATIVE. Support, corrections,
-            privacy requests, and feedback go through the public project tracker so they can be
-            reviewed and answered in one place.
+            privacy requests, and feedback are handled by email at contact@emailpro.website.
           </p>
         </header>
 
         <div className="mt-9 space-y-9 text-base leading-8 text-ink-2">
           <section>
-            <h2 className="font-display text-2xl font-bold text-ink-1">Open a support request</h2>
+            <h2 className="font-display text-2xl font-bold text-ink-1">Email support</h2>
             <p className="mt-3">
-              Use the project issue tracker for bug reports, account questions, content
-              corrections, and privacy requests. If you do not want to create an account there,
-              you can still read existing issues without signing in.
+              Email us about bugs, account questions, content corrections, and privacy requests.
             </p>
             <a
-              href={issuesUrl}
-              target="_blank"
-              rel="noreferrer"
+              href="mailto:contact@emailpro.website"
               className="mt-5 inline-flex items-center gap-2 rounded-full px-5 py-3 font-semibold"
               style={{ background: "var(--brand)", color: "var(--brand-fg)" }}
             >
-              Open the support tracker
-              <ExternalLink className="h-4 w-4" aria-hidden="true" />
+              contact@emailpro.website
             </a>
           </section>
 
@@ -52,7 +44,7 @@ export default function Contact() {
             <p className="mt-3">
               A clear report is easier to act on. Include only the information needed to
               understand the problem, and never post a password, authentication token, full card
-              number, or an unredacted receipt image in a public issue.
+              number, or an unredacted receipt image in an email.
             </p>
             <ul className="mt-4 space-y-2.5">
               {BEFORE.map((item) => (
@@ -75,13 +67,11 @@ export default function Contact() {
               technologies, read the{" "}
               <a className="underline underline-offset-4" href="/privacy">privacy policy</a> and{" "}
               <a className="underline underline-offset-4" href="/cookies">cookie policy</a> first.
-              If the answer is not there, open a tracker request titled Privacy request and
-              describe the action you need. Do not include sensitive records in the public
-              description.
+              If the answer is not there, email us with the subject Privacy request and describe the action you need. Do not attach sensitive records.
             </p>
             <p className="mt-3">
               The service does not currently provide a self-service account deletion control.
-              A request through the tracker is the documented path for access, correction, or
+              An email request is the documented path for access, correction, or
               deletion questions.
             </p>
           </section>
@@ -99,7 +89,7 @@ export default function Contact() {
           <section>
             <h2 className="font-display text-2xl font-bold text-ink-1">What this channel is not</h2>
             <p className="mt-3">
-              The project tracker is not a bank, tax adviser, or emergency service. Do not use it
+              This inbox is not a bank, tax adviser, or emergency service. Do not use it
               to report a lost card, a fraudulent charge, or a financial emergency. Contact your
               bank or the relevant provider directly for those issues. iExpenses cannot reverse a
               payment or access your financial accounts.

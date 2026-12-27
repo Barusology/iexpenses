@@ -27,8 +27,10 @@ export default function CookieConsent() {
           <h2 className="font-display text-lg font-bold">Your cookie choices</h2>
           <p className="mt-1 text-sm leading-6 text-ink-2">
             Essential storage keeps sign-in, your preferences, and error monitoring
-            working. With your permission, Google Analytics and advertising cookies may be
-            used; AdSense loads only on our public content pages. Read the{" "}
+            working. Accept enables optional Google Analytics and personalized ads outside
+            Europe and the UK. On public guide pages, Google AdSense serves ads; in Europe
+            and the UK Google's consent message handles ad personalization, and elsewhere
+            Reject requests non-personalized ads. Read the{" "}
             <a className="underline" href="/cookies">cookie policy</a>.
           </p>
         </div>

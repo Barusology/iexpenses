@@ -109,6 +109,14 @@ export function initializeAdsense() {
   if (script) script.crossOrigin = "anonymous";
 }
 
+export function setAdPersonalization(consent) {
+  if (consent === "rejected") {
+    (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
+  } else if (consent === "accepted") {
+    (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 0;
+  }
+}
+
 export function disableOptionalScripts() {
   window.gtag?.("consent", "update", {
     ad_storage: "denied",
@@ -118,7 +126,8 @@ export function disableOptionalScripts() {
   });
   window.posthog?.opt_out_capturing?.();
   document.getElementById("google-analytics-script")?.remove();
-  document.getElementById("google-adsense-script")?.remove();
+  // Keep the AdSense tag (removing it does not unload it) and request non-personalized ads.
+  (window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1;
   document.getElementById("posthog-script")?.remove();
 
   const analyticsCookies = document.cookie

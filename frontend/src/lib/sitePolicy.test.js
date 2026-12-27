@@ -62,14 +62,14 @@ describe("public page policy", () => {
     expect(shouldLoadPostHog(path)).toBe(false);
   });
 
-  test.each(["/login", "/signup", "/about", "/contact", "/terms"])(
+  test.each(["/about", "/contact", "/terms"])(
     "allows indexing on crawlable page %s",
     (path) => {
       expect(getPageMetadata(path).index).toBe(true);
     },
   );
 
-  test.each(["/dashboard", "/transactions", "/analytics", "/profile", "/unknown"])(
+  test.each(["/login", "/signup", "/dashboard", "/transactions", "/analytics", "/profile", "/unknown"])(
     "marks private or unknown page %s as noindex",
     (path) => {
       expect(getPageMetadata(path).index).toBe(false);

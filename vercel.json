@@ -29,8 +29,8 @@
   ],
   "rewrites": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/:page(dashboard|transactions|analytics|profile|register)",
+      "destination": "/app.html"
     }
   ]
 }

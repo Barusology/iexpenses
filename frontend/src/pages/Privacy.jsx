@@ -80,10 +80,11 @@ export default function Privacy() {
               dashboard, transaction, analytics, profile, about, contact, terms, privacy, or
               cookie-policy pages. Google and its partners may use cookies or similar
               technologies to deliver, measure, and personalize ads as permitted by your
-              settings and applicable requirements. Your cookie choice is used to control
-              optional analytics and advertising personalization. PostHog session recording
-              is also limited to those public content pages and is not enabled on
-              authenticated expense screens.
+              settings and applicable requirements. In the EEA and the UK, Google's consent
+              message handles ad consent; elsewhere, ads are personalized unless you select
+              Reject, which requests non-personalized ads. Your cookie choice also controls
+              optional analytics. PostHog session recording is also limited to those public
+              content pages and is not enabled on authenticated expense screens.
             </p>
             <p className="mt-2">
               You can review or change Google ad personalization settings at{" "}
@@ -95,8 +96,9 @@ export default function Privacy() {
             </p>
             <p className="mt-2">
               Supabase authentication and the site’s theme preference use browser storage
-              to provide core features. Optional analytics and advertising do not load
-              until you accept them through the consent controls.
+              to provide core features. Optional analytics do not load until you accept them
+              through the consent controls. Google AdSense loads on public guide pages so ads
+              can be served there, with ad personalization handled as described above.
             </p>
           </section>
 
@@ -106,17 +108,9 @@ export default function Privacy() {
               Account and expense records are processed to provide the features you use.
               The application does not currently provide a self-service account deletion
               control. To ask about access, correction, or deletion of account information,
-              contact the project through the{" "}
-              <a
-                className="underline"
-                href="https://github.com/Barusology/iexpenses/issues"
-                target="_blank"
-                rel="noreferrer"
-              >
-                iEXPENSES project page
-              </a>
-              ; do not include passwords, receipts, or other sensitive personal information
-              in a public issue.
+              email{" "}
+              <a className="underline" href="mailto:contact@emailpro.website">contact@emailpro.website</a>
+              ; do not include passwords, receipts, or other sensitive personal information.
             </p>
           </section>
 

@@ -25,6 +25,7 @@ import ReceiptOrganizationTips from "@/pages/guides/ReceiptOrganizationTips";
 import MonthlySpendingCheckIn from "@/pages/guides/MonthlySpendingCheckIn";
 import GuideArticle from "@/pages/guides/GuideArticle";
 import ReceiptScanner from "@/pages/ReceiptScanner";
+import NotFound from "@/pages/NotFound";
 import About from "@/pages/About";
 import Contact from "@/pages/Contact";
 import Terms from "@/pages/Terms";
@@ -44,6 +45,7 @@ import {
   initializeAdsense,
   initializeGoogleAnalytics,
   initializePostHog,
+  setAdPersonalization,
 } from "@/lib/optionalScripts";
 
 /**
@@ -122,7 +124,7 @@ function AppRoutes() {
           </ProtectedRoute>
         }
       />
-      <Route path="*" element={<Navigate to="/dashboard" replace />} />
+      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }
@@ -139,6 +141,11 @@ function AppRouter() {
     const leftAdsEligiblePage = wasAdsEligible.current && !adsEligible;
     wasAdsEligible.current = adsEligible;
 
+    if (adsEligible) {
+      initializeAdsense();
+      setAdPersonalization(consent);
+    }
+
     if (consent === "accepted") {
       if (leftAdsEligiblePage) {
         window.location.reload();
@@ -146,7 +153,6 @@ function AppRouter() {
       }
       initializeGoogleAnalytics(pageLocation);
       if (shouldLoadPostHog(location.pathname)) initializePostHog();
-      if (adsEligible) initializeAdsense();
     }
   }, [
     location.pathname,

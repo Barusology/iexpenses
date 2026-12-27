@@ -5,10 +5,16 @@
   "description": "Practical methods for recording cash purchases, reconciling your wallet, and keeping small transactions from vanishing out of your expense history.",
   "category": "Fundamentals",
   "published": "2026-12-10",
-  "updated": "2026-12-10",
+  "updated": "2026-12-27",
   "readMinutes": 8,
   "intro": "Card transactions leave a trail. Cash leaves a gap. That gap is why cash spending often feels larger than the records suggest. You do not need to photograph every note, but you do need a capture method that survives a busy day.",
   "sections": [
+    {
+      "heading": "Why I started recording daily",
+      "paragraphs": [
+        "I sometimes lost track of things I had bought in past days. iExpenses lets me record my spending day by day, so I can see how it goes. I built it for people who lose track of their day-to-day expenses and want a good record of their money."
+      ]
+    },
     {
       "heading": "Start with a wallet baseline",
       "paragraphs": [

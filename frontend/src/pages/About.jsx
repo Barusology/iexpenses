@@ -45,6 +45,16 @@ export default function About() {
         </section>
 
         <section className="mt-14 max-w-3xl space-y-5 text-base leading-8 text-ink-2">
+          <div id="author" className="space-y-5">
+            <h2 className="font-display text-2xl font-bold text-ink-1">Who builds iExpenses</h2>
+            <p>
+              I am a mobile and web app developer with experience in Flutter and Java. I built it for people who lose track of their day-to-day expenses and want a good record of their money.
+            </p>
+            <p>I sometimes lost track of things I had bought in past days. iExpenses lets me record my spending day by day, so I can see how it goes.</p>
+            <p>
+              Questions or corrections: <a className="underline underline-offset-4" href="mailto:contact@emailpro.website">contact@emailpro.website</a>
+            </p>
+          </div>
           <h2 className="font-display text-2xl font-bold text-ink-1">What iExpenses is for</h2>
           <p>
             A useful spending history starts with accurate entries and consistent choices. iExpenses supports manual records and can use receipt OCR to suggest details from an image. Users remain in control of what they enter and should review suggested values before saving. Category totals and charts are summaries of those records, not independent verification of a bank balance or a complete view of every financial obligation.

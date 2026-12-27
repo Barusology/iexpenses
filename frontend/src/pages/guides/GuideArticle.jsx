@@ -109,7 +109,7 @@ export default function GuideArticle() {
               <Clock3 className="h-4 w-4" aria-hidden="true" />
               {guide.readMinutes} minute read
             </span>
-            <span>iExpenses editorial</span>
+            <span><a className="underline underline-offset-4" href="/about#author">By the developer of iExpenses</a></span>
           </div>
         </header>
 

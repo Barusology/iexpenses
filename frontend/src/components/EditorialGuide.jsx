@@ -15,7 +15,7 @@ export default function EditorialGuide({ title, description, updated, sections }
           </h1>
           <p className="mt-5 text-lg leading-8 text-ink-2">{description}</p>
           <p className="mt-4 text-sm text-ink-3">
-            iExpenses editorial guide <span aria-hidden="true">·</span> Updated {updated}
+            <a className="underline underline-offset-4" href="/about#author">By the developer of iExpenses</a> <span aria-hidden="true">·</span> Updated {updated}
           </p>
         </header>
 
