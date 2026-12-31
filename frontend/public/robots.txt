@@ -1,9 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /dashboard
-Disallow: /transactions
-Disallow: /analytics
-Disallow: /profile
 Disallow: /api/
 Disallow: /auth/
 
